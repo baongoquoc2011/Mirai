@@ -79,6 +79,10 @@ Preferiblemente colores oscuros, la aplicación no soporta temas claros."</strin
     <string name="revanced_debug_title">Habilitar registro de depuración</string>
     <string name="revanced_default_app_settings_summary">Para abrir los enlaces de YouTube Music en RVX Music, activa \'Abrir enlaces soportados\' y activa las direcciones web soportadas.</string>
     <string name="revanced_default_app_settings_title">Abrir ajustes predeterminados de la app</string>
+    <string name="revanced_disable_auto_audio_tracks_summary">"Deshabilita las pistas de audio automatizadas para podcasts.
+
+Limitación: Si 'Datos de streaming espóa' está habilitado y el cliente por defecto es 'Android VR Auth', esto puede no funcionar."</string>
+    <string name="revanced_disable_auto_audio_tracks_title">Desactivar pistas de audio automáticas forzadas</string>
     <string name="revanced_disable_auto_captions_summary">Desactiva la activación automática de los subtítulos forzados en el reproductor de vídeo.</string>
     <string name="revanced_disable_auto_captions_title">Desactivar subtítulos automáticos</string>
     <string name="revanced_disable_cairo_splash_animation_summary">Deshabilita la animación de bienvenida \"Cairo\" cuando se inicia la aplicación.</string>
@@ -148,11 +152,6 @@ Limitantes: Los segmentos de SponsorBlock no se mostrarán en la barra de acció
     <string name="revanced_enable_zen_mode_podcast_title">Activar el modo Zen en podcasts</string>
     <string name="revanced_enable_zen_mode_summary">Añade un tinte gris al reproductor de vídeo para reducir la fatiga visual.</string>
     <string name="revanced_enable_zen_mode_title">Activar modo zen</string>
-    <string name="revanced_extended_settings_export_failed">Error al exportar los ajustes.</string>
-    <string name="revanced_extended_settings_export_success">Los ajustes se han exportado correctamente.</string>
-    <string name="revanced_extended_settings_import">Importar</string>
-    <string name="revanced_extended_settings_import_reset">La configuración se restableció a los valores predeterminados.</string>
-    <string name="revanced_extended_settings_title">RVX</string>
     <string name="revanced_external_downloader_action_summary">"El botón Descargar abre su descargador externo.
 
  • Solo anula el botón de acción Descargar en el reproductor.
@@ -174,7 +173,7 @@ Descarga %2$s desde el sitio web."</string>
     <string name="revanced_hide_account_menu_filter_strings_title">Filtro de menú de cuenta</string>
     <string name="revanced_hide_account_menu_summary">Oculta los elementos del menú de la cuenta usando el filtro personalizado.</string>
     <string name="revanced_hide_account_menu_title">Ocultar menú de cuenta</string>
-    <string name="revanced_hide_action_button_add_to_playlist_summary">Oculta botón Guardar.</string>
+    <string name="revanced_hide_action_button_add_to_playlist_summary">Oculta el botón Guardar.</string>
     <string name="revanced_hide_action_button_add_to_playlist_title">Ocultar botón Guardar</string>
     <string name="revanced_hide_action_button_comment_summary">Oculta el botón de comentarios.</string>
     <string name="revanced_hide_action_button_comment_title">Ocultar botón de comentarios</string>
@@ -363,6 +362,8 @@ Hay limitaciones estructurales en el parcheo, actividades tales como Buscar y Aj
     <string name="revanced_replace_navigation_upgrade_button_summary">Reemplaza el botón \"Actualizar\" con el botón \"Configuración\".</string>
     <string name="revanced_replace_navigation_upgrade_button_title">Reemplazar botón \"Actualizar\"</string>
     <string name="revanced_reset_to_default_toast">Restaurar valores predeterminados.</string>
+    <string name="revanced_restart_first_run">Reiniciar para cargar el diseño normalmente</string>
+    <string name="revanced_restart_message">Actualizar y reiniciar</string>
     <string name="revanced_restore_old_comments_popup_panels_summary">Devuelve los paneles emergentes de comentarios al estilo antiguo.</string>
     <string name="revanced_restore_old_comments_popup_panels_title">Restaurar paneles emergentes de comentarios antiguos</string>
     <string name="revanced_restore_old_player_background_summary">Devuelve el fondo del reproductor al estilo antiguo.</string>
@@ -466,7 +467,38 @@ Toca para ver cómo crear una clave de API."</string>
     <string name="revanced_sb_toast_on_connection_error_sum">Muestra un mensaje si la API de SponsorBlock no está disponible.</string>
     <string name="revanced_sb_toast_on_skip">Mostrar mensaje al omitir segmento automáticamente</string>
     <string name="revanced_sb_toast_on_skip_sum">Mensaje emergente que se muestra cuando se salta un segmento automáticamente.</string>
+    <string name="revanced_settings_export_as_file">Exportar configuración como un archivo</string>
+    <string name="revanced_settings_export_failed">Fallo al exportar configuración.</string>
+    <string name="revanced_settings_export_success">La configuración fue exportada exitosamente.</string>
+    <string name="revanced_settings_import">Importar</string>
+    <string name="revanced_settings_import_as_file">Importar configuración desde el archivo</string>
+    <string name="revanced_settings_import_copy">Copiar</string>
+    <string name="revanced_settings_import_export_as_text">Importar / Exportar configuración como texto</string>
+    <string name="revanced_settings_import_export_summary">Importar / Exportar la configuración de RVX Music.</string>
+    <string name="revanced_settings_import_export_title">Importar / Exportar configuración</string>
+    <string name="revanced_settings_import_failed">Error de importación: %s</string>
+    <string name="revanced_settings_import_reset">Configuración restablecida por defecto.</string>
+    <string name="revanced_settings_import_success">Configuración importada de %d.</string>
+    <string name="revanced_settings_reset">Restablecer</string>
+    <string name="revanced_settings_search_clear_history">Eliminar el historial de búsqueda</string>
+    <string name="revanced_settings_search_clear_history_message">¿Deseas borrar el historial de búsqueda?</string>
+    <string name="revanced_settings_search_empty_history_summary">Para guardar el historial de búsqueda, escriba una consulta de búsqueda y pulse Intro.</string>
+    <string name="revanced_settings_search_empty_history_title">El historial de búsqueda está vacío</string>
+    <string name="revanced_settings_search_history_summary_off">El historial de búsqueda de los ajustes está oculto.</string>
+    <string name="revanced_settings_search_history_summary_on">El historial de búsqueda de los ajustes está visible.</string>
+    <string name="revanced_settings_search_history_title">Mostrar historial de búsqueda de ajustes</string>
+    <string name="revanced_settings_search_no_results_summary">Intenta otra palabra clave.</string>
+    <string name="revanced_settings_search_no_results_title">No se encontraron resultados para %s.</string>
+    <string name="revanced_settings_search_recent_searches">Búsquedas recientes</string>
+    <string name="revanced_settings_search_remove_message">¿Eliminar del historial?</string>
+    <string name="revanced_settings_search_tips_summary">"• Toque una ruta para navegar hasta ella.
+• Mantenga pulsado un ajuste para navegar hasta el.
+• Pulse Enter para guardar una consulta de búsqueda en el historial.
+• La búsqueda ignora las mayúsculas y minúsculas y la puntuación.
+• Los ajustes principales aparecen por encima de los ajustes secundarios desactivados."</string>
+    <string name="revanced_settings_search_tips_title">Consejos de búsqueda</string>
     <string name="revanced_settings_search_title">Buscar %s</string>
+    <string name="revanced_settings_title">RVX</string>
     <string name="revanced_share_copy_settings_success">Ajustes copiados en el portapapeles.</string>
     <string name="revanced_spoof_app_version_summary">"Modificación de la versión del cliente a la versión antigua.
 
@@ -486,14 +518,8 @@ Toca para ver cómo crear una clave de API."</string>
     <string name="revanced_spoof_client_title">Falsificar cliente</string>
     <string name="revanced_spoof_client_type_summary">"Define un cliente de por defecto para el falsificado."</string>
     <string name="revanced_spoof_client_type_title">Cliente por defecto</string>
-    <string name="revanced_spoof_player_parameter_summary">"Falsifica el parámetro del reproductor para prevenir problemas de reproducción.
-
-Efecto secundario:
-• Puede que los subtítulos aparezcan puestos arriba del reproductor en lugar de abajo."</string>
-    <string name="revanced_spoof_player_parameter_title">Falsificar parámetro del reproductor</string>
     <string name="revanced_spoof_streaming_data_client_entry_android_creator">Creador de android</string>
     <string name="revanced_spoof_streaming_data_client_entry_android_vr">Android RV</string>
-    <string name="revanced_spoof_streaming_data_client_entry_mweb">Web Móvil</string>
     <string name="revanced_spoof_streaming_data_client_entry_tv">TV</string>
     <string name="revanced_spoof_streaming_data_client_entry_visionos">visionOS</string>
     <string name="revanced_spoof_streaming_data_default_client_summary">Define un cliente predeterminado para falsificar.
@@ -501,12 +527,21 @@ Efecto secundario:
 Problemas conocidos:
 • El audio se puede trabar durante la reproducción.</string>
     <string name="revanced_spoof_streaming_data_default_client_title">Cliente predeterminado</string>
+    <string name="revanced_spoof_streaming_data_failed_forbidden">No se han podido obtener las transmisiones de ningún cliente.</string>
+    <string name="revanced_spoof_streaming_data_failed_forbidden_suggestion">Intente cambiar el cliente predeterminado a TV.</string>
     <string name="revanced_spoof_streaming_data_stats_for_nerds_summary">Muestra el cliente utilizado para obtener datos de streaming en Estadísticas para nerds.</string>
     <string name="revanced_spoof_streaming_data_stats_for_nerds_title">Mostrar en estadísticas para nerds</string>
     <string name="revanced_spoof_streaming_data_summary">"Falsifica las transmisiones de video para prevenir problemas de reproducción.
 
 Si eres un usuario de YouTube Premium, esta opción puede ser necesaria."</string>
     <string name="revanced_spoof_streaming_data_title">Falsificar datos de transmisión</string>
+    <string name="revanced_spoof_streaming_data_use_yt_dlp_ejs_summary">"Cuando esté activado, el Script Externo de JavaScript para yt-dlp (yt-dlp-ejs) será utilizado para deofuscar la URL de streaming en 'TV' y 'Web Móvil'
+
+• El reproductor de JavaScript para deofuscar se mantiene actualizado.
+• El vídeo puede tardar entre 5 y 15 segundos en empezar."</string>
+    <string name="revanced_spoof_streaming_data_use_yt_dlp_ejs_title">Usar yt-dlp ejs (todavía en desarrollo)</string>
+    <string name="revanced_spoof_streaming_data_vr_auth_token_about_summary">Pulsa para ver cómo obtener un token de autenticación.</string>
+    <string name="revanced_spoof_streaming_data_vr_auth_token_about_title">Acerca de la autenticación de Android VR</string>
     <string name="revanced_spoof_video_streams_default_client_summary">Efecto secundario:
 • La aplicación puede verse forzada a cerrarse al usar una VPN o DNS.
 • El audio puede entrecortarse de forma intermitente durante la reproducción en clientes de transmisión con tasa de bits adaptable (todos los clientes excepto Android VR 1.43.32).</string>

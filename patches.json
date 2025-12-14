@@ -152,6 +152,7 @@
     "dependencies": [
       "Settings for YouTube",
       "BytecodePatch",
+      "BytecodePatch",
       "BytecodePatch"
     ],
     "compatiblePackages": {
@@ -194,7 +195,9 @@
     "use": false,
     "dependencies": [],
     "compatiblePackages": {
-      "com.spotify.music": null
+      "com.spotify.music": [
+        "9.0.90.1229"
+      ]
     },
     "options": [
       {
@@ -427,7 +430,7 @@
         "description": "The icon to apply to the app.\n\nIf a path to a folder is provided, the folder must contain the following folders:\n\n- mipmap-xxxhdpi\n- mipmap-xxhdpi\n- mipmap-xhdpi\n- mipmap-hdpi\n- mipmap-mdpi\n\nEach of these folders must contain the following files:\n\n- adaptiveproduct_youtube_background_color_108.png\n- adaptiveproduct_youtube_foreground_color_108.png\n- ic_launcher.png\n- ic_launcher_round.png",
         "required": true,
         "type": "kotlin.String",
-        "default": "xisr_special",
+        "default": "xisr_winter",
         "values": {
           "AFN Blue": "afn_blue",
           "AFN Red": "afn_red",
@@ -444,6 +447,7 @@
           "Vanced Black": "vanced_black",
           "Vanced Light": "vanced_light",
           "Xisr Special": "xisr_special",
+          "Xisr Winter": "xisr_winter",
           "Xisr Yellow": "xisr_yellow",
           "YouTube": "youtube",
           "YouTube Black": "youtube_black"
@@ -774,7 +778,9 @@
       "BytecodePatch"
     ],
     "compatiblePackages": {
-      "com.spotify.music": null
+      "com.spotify.music": [
+        "9.0.90.1229"
+      ]
     },
     "options": [
       {
@@ -1028,7 +1034,7 @@
     "use": true,
     "dependencies": [
       "Settings for YouTube",
-      "BytecodePatch"
+      "ResourcePatch"
     ],
     "compatiblePackages": {
       "com.google.android.youtube": [
@@ -1048,7 +1054,7 @@
     "use": true,
     "dependencies": [
       "Settings for YouTube Music",
-      "BytecodePatch"
+      "ResourcePatch"
     ],
     "compatiblePackages": {
       "com.google.android.apps.youtube.music": [
@@ -1358,7 +1364,9 @@
     "use": true,
     "dependencies": [],
     "compatiblePackages": {
-      "com.spotify.music": null
+      "com.spotify.music": [
+        "9.0.90.1229"
+      ]
     },
     "options": []
   },
@@ -1368,7 +1376,9 @@
     "use": true,
     "dependencies": [],
     "compatiblePackages": {
-      "com.spotify.music": null
+      "com.spotify.music": [
+        "9.0.90.1229"
+      ]
     },
     "options": []
   },
@@ -1498,7 +1508,8 @@
         "default": "app.revanced",
         "values": {
           "ReVanced MicroG": "app.revanced",
-          "Original MicroG": "com.google"
+          "Original MicroG": "com.google",
+          "Vanced MicroG": "com.mgoogle"
         }
       },
       {
@@ -1585,7 +1596,8 @@
         "default": "app.revanced",
         "values": {
           "ReVanced MicroG": "app.revanced",
-          "Original MicroG": "com.google"
+          "Original MicroG": "com.google",
+          "Vanced MicroG": "com.mgoogle"
         }
       },
       {
@@ -1649,7 +1661,9 @@
       "BytecodePatch"
     ],
     "compatiblePackages": {
-      "com.spotify.music": null
+      "com.spotify.music": [
+        "9.0.90.1229"
+      ]
     },
     "options": []
   },
@@ -1806,6 +1820,8 @@
     "dependencies": [
       "Settings for YouTube",
       "BytecodePatch",
+      "BytecodePatch",
+      "ResourcePatch",
       "BytecodePatch",
       "ResourcePatch",
       "ResourcePatch"
@@ -2229,7 +2245,9 @@
       "BytecodePatch"
     ],
     "compatiblePackages": {
-      "com.spotify.music": null
+      "com.spotify.music": [
+        "9.0.90.1229"
+      ]
     },
     "options": []
   },
@@ -2282,6 +2300,7 @@
       "ResourcePatch",
       "Settings for YouTube",
       "ResourcePatch",
+      "BytecodePatch",
       "BytecodePatch",
       "ResourcePatch"
     ],
@@ -2752,7 +2771,9 @@
     "use": true,
     "dependencies": [],
     "compatiblePackages": {
-      "com.spotify.music": null
+      "com.spotify.music": [
+        "9.0.90.1229"
+      ]
     },
     "options": []
   },
@@ -3379,6 +3400,50 @@
     "options": []
   },
   {
+    "name": "Translations for Reddit",
+    "description": "Add translations for RVX settings.",
+    "use": true,
+    "dependencies": [
+      "Settings for Reddit"
+    ],
+    "compatiblePackages": {
+      "com.reddit.frontpage": [
+        "2024.17.0",
+        "2025.05.1",
+        "2025.12.1"
+      ]
+    },
+    "options": [
+      {
+        "key": "customTranslations",
+        "title": "Custom translations",
+        "description": "The path to the \u0027strings.xml\u0027 file.\nPlease note that applying the \u0027strings.xml\u0027 file will overwrite all existing translations.",
+        "required": true,
+        "type": "kotlin.String",
+        "default": "",
+        "values": null
+      },
+      {
+        "key": "selectedTranslations",
+        "title": "Translations to add",
+        "description": "A list of translations to be added for the RVX settings, separated by commas.",
+        "required": true,
+        "type": "kotlin.String",
+        "default": "ar, az-rAZ, bg-rBG, da-rDK, de-rDE, el-rGR, es-rES, fil-rPH, fr-rFR, hu-rHU, id-rID, in, it-rIT, iw-rIL, ja-rJP, ko-rKR, pl-rPL, pt-rBR, ru-rRU, tr-rTR, uk-rUA, vi-rVN, zh-rCN, zh-rTW",
+        "values": null
+      },
+      {
+        "key": "selectedStringResources",
+        "title": "String resources to keep",
+        "description": "A list of string resources to be kept, separated by commas.\nString resources not in the list will be removed from the app.\n\nDefault string resource, English, is not removed.",
+        "required": true,
+        "type": "kotlin.String",
+        "default": "af, am, ar, ar-rXB, as, az, b+es+419, b+sr+Latn, be, bg, bn, bs, ca, cs, da, de, el, en-rAU, en-rCA, en-rGB, en-rIN, en-rXA, en-rXC, es, es-rUS, et, eu, fa, fi, fil-rPH, fr, fr-rCA, gl, gu, hi, hr, hu, hy, id, in, is, it, iw, ja, ka, kk, km, kn, ko, ky, lo, lt, lv, mk, ml, mn, mr, ms, my, nb, ne, nl, no, or, pa, pl, pt, pt-rBR, pt-rPT, ro, ru, si, sk, sl, sq, sr, sv, sw, ta, te, th, tl, tr, uk, ur, uz, vi, zh, zh-rCN, zh-rHK, zh-rTW, zu",
+        "values": null
+      }
+    ]
+  },
+  {
     "name": "Translations for YouTube",
     "description": "Add translations or remove string resources.",
     "use": true,
@@ -3483,7 +3548,9 @@
       "BytecodePatch"
     ],
     "compatiblePackages": {
-      "com.spotify.music": null
+      "com.spotify.music": [
+        "9.0.90.1229"
+      ]
     },
     "options": []
   },
@@ -3496,7 +3563,9 @@
       "RawResourcePatch"
     ],
     "compatiblePackages": {
-      "com.ysy.app.firewall": null
+      "com.ysy.app.firewall": [
+        "1.3.4"
+      ]
     },
     "options": []
   },

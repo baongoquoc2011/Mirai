@@ -80,6 +80,10 @@ Use cores escuras se possível, pois o aplicativo não suporta temas claros."</s
     <string name="revanced_debug_title">Ativar o registro de depuração</string>
     <string name="revanced_default_app_settings_summary">Para abrir links do YouTube Music no RVX Music, ative Abrir links suportados e ative todos os endereços da web suportados.</string>
     <string name="revanced_default_app_settings_title">Abrir configurações padrão do aplicativo</string>
+    <string name="revanced_disable_auto_audio_tracks_summary">"Desativa faixas de áudio automáticas para podcasts.
+
+Limitação: Se o 'Dados de transmissão falsos' estiver ativado e o cliente padrão for 'Android VR Autenticação', isso pode não funcionar."</string>
+    <string name="revanced_disable_auto_audio_tracks_title">Desativar faixas de áudio automáticas forçadas</string>
     <string name="revanced_disable_auto_captions_summary">Desativa a ativação forçada de legendas automáticas.</string>
     <string name="revanced_disable_auto_captions_title">Desativar legendas automáticas</string>
     <string name="revanced_disable_cairo_splash_animation_summary">Desabilita a animação inicial do Cairo quando o aplicativo é iniciado.</string>
@@ -153,11 +157,6 @@ Limitações: segmentos de patrocinadores não são exibidos na barra de busca."
     <string name="revanced_enable_zen_mode_podcast_title">Ativar o modo Calmo em podcasts</string>
     <string name="revanced_enable_zen_mode_summary">Ativa uma cor cinza claro para o fundo do reprodutor para reduzir o cansaço visual.</string>
     <string name="revanced_enable_zen_mode_title">Ativar modo Calmo</string>
-    <string name="revanced_extended_settings_export_failed">Falha ao exportar configurações.</string>
-    <string name="revanced_extended_settings_export_success">As configurações foram exportadas com sucesso.</string>
-    <string name="revanced_extended_settings_import">Importar</string>
-    <string name="revanced_extended_settings_import_reset">Configurações redefinidas para o padrão</string>
-    <string name="revanced_extended_settings_title">RVX</string>
     <string name="revanced_external_downloader_action_summary">"O botão de Download abre seu aplicativo de download externo.
 
 • Substitui apenas a ação do botão de download no reprodutor.
@@ -490,7 +489,7 @@ Clique para ver como emitir uma chave de API."</string>
     <string name="revanced_settings_import_failed">A importação falhou: %s.</string>
     <string name="revanced_settings_import_reset">Configurações redefinidas para o padrão.</string>
     <string name="revanced_settings_import_success">Configurações %d importadas.</string>
-    <string name="revanced_settings_reset">Reiniciar</string>
+    <string name="revanced_settings_reset">Redefinir</string>
     <string name="revanced_settings_search_clear_history">Limpar histórico de pesquisa</string>
     <string name="revanced_settings_search_clear_history_message">Tem certeza que deseja limpar todo o histórico de pesquisa?</string>
     <string name="revanced_settings_search_empty_history_summary">Para salvar o histórico de pesquisa, digite uma consulta de pesquisa e pressione Enter.</string>
@@ -526,29 +525,22 @@ Clique para ver como emitir uma chave de API."</string>
     <string name="revanced_spoof_app_version_target_summary">Selecione a versão do app para falsificação.</string>
     <string name="revanced_spoof_app_version_target_title">Versão da falsificação do aplicativo</string>
     <string name="revanced_spoof_app_version_title">Falsificar a versão do aplicativo</string>
-    <string name="revanced_spoof_client_summary">"Falsificar o cliente para evitar problemas de reprodução.
-
-Se isto for ativado, o \"Spoofar parâmetro do reprodutor\" poderá ser desativado.
-
-Efeito colateral:
-- O menu suspenso do reprodutor pode não ser exibido corretamente."</string>
+    <string name="revanced_spoof_client_summary">Falsificar o cliente para evitar problemas de reprodução.</string>
     <string name="revanced_spoof_client_title">Falsificar cliente</string>
     <string name="revanced_spoof_client_type_summary">"Define um cliente padrão para falsificar."</string>
     <string name="revanced_spoof_client_type_title">Cliente padrão</string>
-    <string name="revanced_spoof_player_parameter_summary">"Falsificar o parâmetro de reprodutor para evitar problemas de reprodução.
-
-Efeito lateral:
-• Às vezes as legendas estão localizadas na parte superior do reprodutor ao invés da parte inferior."</string>
-    <string name="revanced_spoof_player_parameter_title">Falsificação de parâmetro do reprodutor</string>
     <string name="revanced_spoof_streaming_data_client_entry_android_creator">Android Studio</string>
+    <string name="revanced_spoof_streaming_data_client_entry_android_no_sdk">Android Não SDK</string>
     <string name="revanced_spoof_streaming_data_client_entry_android_vr">Android VR</string>
-    <string name="revanced_spoof_streaming_data_client_entry_mweb">Mobile Web</string>
     <string name="revanced_spoof_streaming_data_client_entry_tv">TV</string>
+    <string name="revanced_spoof_streaming_data_client_entry_tv_legacy">TV Legado</string>
     <string name="revanced_spoof_streaming_data_client_entry_visionos">visionOS</string>
     <string name="revanced_spoof_streaming_data_default_client_summary">Define um cliente padrão para falsificar.</string>
     <string name="revanced_spoof_streaming_data_default_client_title">Cliente padrão</string>
     <string name="revanced_spoof_streaming_data_failed_forbidden">Não foi possível obter nenhum fluxo de cliente.</string>
     <string name="revanced_spoof_streaming_data_failed_forbidden_suggestion">Tente alterar o cliente padrão para TV.</string>
+    <string name="revanced_spoof_streaming_data_no_sdk_auth_token_about_summary">Clique para ver como obter um token de autenticação.</string>
+    <string name="revanced_spoof_streaming_data_no_sdk_auth_token_about_title">Sobre o Android: Sem autenticação do SDK</string>
     <string name="revanced_spoof_streaming_data_stats_for_nerds_summary">Exibir o cliente usado para buscar dados de streaming em estatísticas para nerds.</string>
     <string name="revanced_spoof_streaming_data_stats_for_nerds_title">Exibir em Estatísticas para nerds</string>
     <string name="revanced_spoof_streaming_data_summary">"Falsificar o cliente de reprodução de vídeo para prevenir problemas de reprodução. 
@@ -564,10 +556,10 @@ Se você estiver tendo problemas com seu cliente JavaScript, tente desativar ist
 • O JavaScript do reprodutor para desofuscação é mantido atualizado.
 • O vídeo pode levar de 5 a 15 segundos para iniciar."</string>
     <string name="revanced_spoof_streaming_data_use_yt_dlp_ejs_title">Usar yt-dlp ejs (WIP)</string>
-    <string name="revanced_spoof_streaming_data_vr_activation_code_dialog_open_website_text">Abrir site</string>
-    <string name="revanced_spoof_streaming_data_vr_activation_code_toast_copy">Código de ativação copiado para a área de transferência: %s.</string>
-    <string name="revanced_spoof_streaming_data_vr_auth_token_dialog_get_authorization_token_text">Obter token de autorização</string>
-    <string name="revanced_spoof_streaming_data_vr_auth_token_dialog_reset_text">Reiniciar</string>
+    <string name="revanced_spoof_streaming_data_vr_auth_token_about_summary">Clique para ver como obter um token de autenticação.</string>
+    <string name="revanced_spoof_streaming_data_vr_auth_token_about_title">Sobre o Android VR Autenticação</string>
+    <string name="revanced_spoof_video_streams_default_client_title">Cliente padrão</string>
+    <string name="revanced_spoof_video_streams_summary">Falsificar o cliente de reprodução de vídeo para prevenir problemas de reprodução. </string>
     <string name="revanced_watch_history_type_entry_1">Original</string>
     <string name="revanced_watch_history_type_entry_2">Substituir domínio</string>
     <string name="revanced_watch_history_type_entry_3">Bloquear histórico de exibição</string>
@@ -575,4 +567,15 @@ Se você estiver tendo problemas com seu cliente JavaScript, tente desativar ist
 • Substituir domínio: segue as configurações do histórico de exibição da conta do Google.
 • Bloquear histórico de exibição: o histórico de exibição é bloqueado."</string>
     <string name="revanced_watch_history_type_title">Tipo de histórico de exibição</string>
+    <string name="revanced_webview_contextual_menu_get_data_sync_id">Obter Id de sincronização de dados</string>
+    <string name="revanced_webview_contextual_menu_get_visitor_data">Obter Dados do visitante</string>
+    <string name="revanced_webview_contextual_menu_refresh">Atualizar</string>
+    <string name="revanced_webview_cookies">Cookies</string>
+    <string name="revanced_webview_copy">Copiar</string>
+    <string name="revanced_webview_data_sync_id">Id de sincronização de dados</string>
+    <string name="revanced_webview_toast_copy_success">%s Copiado para a área de transferência.</string>
+    <string name="revanced_webview_toast_empty">%s está vazio.</string>
+    <string name="revanced_webview_toast_no_network">Por favor, verifique sua conexão de rede.</string>
+    <string name="revanced_webview_toast_unavailable">O WebView não está disponível.</string>
+    <string name="revanced_webview_visitor_data">Dados do visitante</string>
 </resources>

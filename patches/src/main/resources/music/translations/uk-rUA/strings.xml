@@ -80,6 +80,10 @@
     <string name="revanced_debug_title">Ведення журналу налагодження</string>
     <string name="revanced_default_app_settings_summary">Щоб відкривати посилання на YouTube Music у RVX Music, увімкніть \"Відкривати підтримувані посилання\" та активуйте підтримувані веб-адреси.</string>
     <string name="revanced_default_app_settings_title">Відкрити налаштування за замовчуванням</string>
+    <string name="revanced_disable_auto_audio_tracks_summary">"Вимикає примусові автоматичні звукові доріжки для подкастів.
+
+Лімітація: якщо увімкнено 'Підробка потокових даних' а типовий клієнт є 'Android VR автентифікація', це може не працювати."</string>
+    <string name="revanced_disable_auto_audio_tracks_title">Вимкнути примусові автоматичні звукові доріжки</string>
     <string name="revanced_disable_auto_captions_summary">Вимикає примусове ввімкнення автоматичних субтитрів.</string>
     <string name="revanced_disable_auto_captions_title">Вимкнути примусові авто субтитри</string>
     <string name="revanced_disable_cairo_splash_animation_summary">Вимикає сплеш анімацію Каїр під час запуску застосунку.</string>
@@ -151,11 +155,6 @@
     <string name="revanced_enable_zen_mode_podcast_title">Увімкнути режим \"Дзен\" у подкастах</string>
     <string name="revanced_enable_zen_mode_summary">Вмикає світло-сірий колір фону плеєра, щоб зменшити навантаження на очі.</string>
     <string name="revanced_enable_zen_mode_title">Увімкнути режим \"Дзен\"</string>
-    <string name="revanced_extended_settings_export_failed">Не вдалося експортувати налаштування.</string>
-    <string name="revanced_extended_settings_export_success">Налаштування було вдало експортовано.</string>
-    <string name="revanced_extended_settings_import">Імпортувати</string>
-    <string name="revanced_extended_settings_import_reset">Налаштування скинуто до стандартних.</string>
-    <string name="revanced_extended_settings_title">RVX</string>
     <string name="revanced_external_downloader_action_summary">"Кнопка \"Завантажити\" відкриває ваш зовнішній завантажувач.
 
 • Підміняє лише кнопку \"Завантажити\" на панелі дій в плеєрі.
@@ -488,6 +487,24 @@
     <string name="revanced_settings_import_reset">Налаштування скинуто до стандартних.</string>
     <string name="revanced_settings_import_success">Налаштування в кількості: %d успішно відновлено.</string>
     <string name="revanced_settings_reset">Скинути</string>
+    <string name="revanced_settings_search_clear_history">Очистити історію пошуку</string>
+    <string name="revanced_settings_search_clear_history_message">Очистити всю історію пошуку?</string>
+    <string name="revanced_settings_search_empty_history_summary">Для збереження історії пошуку, введіть пошуковий запит і натисніть Ввести.</string>
+    <string name="revanced_settings_search_empty_history_title">Історія пошуку порожня</string>
+    <string name="revanced_settings_search_history_summary_off">Історію пошуку налаштувань не показується.</string>
+    <string name="revanced_settings_search_history_summary_on">Історію пошуку налаштувань показується.</string>
+    <string name="revanced_settings_search_history_title">Показати історію пошуку налаштувань</string>
+    <string name="revanced_settings_search_no_results_summary">Спробуйте інше ключове слово.</string>
+    <string name="revanced_settings_search_no_results_title">\'%s\' Не знайдено.</string>
+    <string name="revanced_settings_search_recent_searches">Недавні пошуки</string>
+    <string name="revanced_settings_search_remove_message">Видалити з історії пошуку?</string>
+    <string name="revanced_settings_search_tips_summary">"• Натисніть на шлях, щоб перейти до нього.
+• Тривале натискання, щоб перейти до налаштувань.
+• Натисніть \"Ввести\", щоб зберегти запити пошуку.
+• Пошук ігнорує регістр та пунктуацію.
+• Батьківські налаштування пріоритетніші за налаштування дитини."</string>
+    <string name="revanced_settings_search_tips_title">Поради щодо пошуку</string>
+    <string name="revanced_settings_search_title">Пошук %s</string>
     <string name="revanced_settings_title">RVX</string>
     <string name="revanced_share_copy_settings_success">Налаштування скопійовано до буфера обміну.</string>
     <string name="revanced_spoof_app_version_summary">"Підміняє версію клієнта на старішу версію.
@@ -513,27 +530,31 @@
     <string name="revanced_spoof_client_title">Підмінити клієнт</string>
     <string name="revanced_spoof_client_type_summary">"Визначає клієнт за замовчуванням для підробки."</string>
     <string name="revanced_spoof_client_type_title">Клієнт за замовчуванням</string>
-    <string name="revanced_spoof_player_parameter_summary">"Підмінює параметр плеєра, щоб запобігти проблемам із відтворенням.
-
-Побічний ефект:
-• Іноді субтитри розташовані у верхній частині плеєра, а не внизу."</string>
-    <string name="revanced_spoof_player_parameter_title">Підмінити параметр плеєра</string>
     <string name="revanced_spoof_streaming_data_client_entry_android_creator">Android Studio</string>
+    <string name="revanced_spoof_streaming_data_client_entry_android_no_sdk">Android без SDK</string>
     <string name="revanced_spoof_streaming_data_client_entry_android_vr">Android VR</string>
-    <string name="revanced_spoof_streaming_data_client_entry_mweb">Мобільний веб</string>
     <string name="revanced_spoof_streaming_data_client_entry_tv">ТБ</string>
+    <string name="revanced_spoof_streaming_data_client_entry_tv_legacy">Попереднє ТБ</string>
     <string name="revanced_spoof_streaming_data_client_entry_visionos">visionOS</string>
     <string name="revanced_spoof_streaming_data_default_client_summary">Визначає клієнт за замовчуванням для підробки.</string>
     <string name="revanced_spoof_streaming_data_default_client_title">Клієнт за замовчуванням</string>
+    <string name="revanced_spoof_streaming_data_failed_forbidden">Не вдалося отримати клієнтські відеопотоки.</string>
+    <string name="revanced_spoof_streaming_data_failed_forbidden_suggestion">Спробуйте змінити клієнт за замовчуванням на ТБ.</string>
+    <string name="revanced_spoof_streaming_data_no_sdk_auth_token_about_summary">Натисніть, щоб переглянути, як отримати токен авторизації.</string>
+    <string name="revanced_spoof_streaming_data_no_sdk_auth_token_about_title">Про авторизацію Android No SDK</string>
     <string name="revanced_spoof_streaming_data_stats_for_nerds_summary">Показує клієнт, який використовується для отримання потокових даних у \"Статистиці для сисадмінів\".</string>
     <string name="revanced_spoof_streaming_data_stats_for_nerds_title">Показувати у \"Статистиці для сисадмінів\"</string>
     <string name="revanced_spoof_streaming_data_summary">"Підміняє клієнтські відеопотоки, щоб запобігти відтворенню проблем.
 
 Якщо ви користувач YouTube Premium, цей параметр може бути не потрібен."</string>
     <string name="revanced_spoof_streaming_data_title">Підробка потокових даних</string>
-    <string name="revanced_spoof_video_streams_default_client_entry_ios_music_6_21">iOS Music 6.21</string>
-    <string name="revanced_spoof_video_streams_default_client_entry_ios_music_7_04">iOS Music 7.04</string>
-    <string name="revanced_spoof_video_streams_default_client_entry_ios_music_8_12">iOS Music 8.12</string>
+    <string name="revanced_spoof_streaming_data_use_yt_dlp_ejs_summary">"При включенні 'Зовнішній JavaScript для yt-dlp (yt-dlp-ejs)' буде використовуватися для деобфускації URL-адреси потокової передачі на 'ТБ та 'Мобільному перегляді'.
+
+• JavaScript-код плеєра для деобфускації постійно оновлюється.
+• Запуск відео може тривати від 5 до 15 секунд."</string>
+    <string name="revanced_spoof_streaming_data_use_yt_dlp_ejs_title">Використовувати ejs yt-dlp (Ще в розробці)</string>
+    <string name="revanced_spoof_streaming_data_vr_auth_token_about_summary">Натисніть, щоб побачити, як отримати токен автентифікації.</string>
+    <string name="revanced_spoof_streaming_data_vr_auth_token_about_title">Про авторизацію Android VR</string>
     <string name="revanced_spoof_video_streams_default_client_summary">"Визначає клієнт за замовчуванням для підробки."</string>
     <string name="revanced_spoof_video_streams_default_client_title">Клієнт за замовчуванням</string>
     <string name="revanced_spoof_video_streams_summary">Підробка клієнтськіх відеопотоків, щоб запобігти проблем з відтворенням.
@@ -549,4 +570,16 @@
 • Замінити домен: Дотримується налаштувань історії переглядів облікового запису Google.
 • Блокувати історію переглядів: Історію переглядів заблоковано."</string>
     <string name="revanced_watch_history_type_title">Тип історії перегляду</string>
+    <string name="revanced_webview_contextual_menu_get_cookies">Отримати куки</string>
+    <string name="revanced_webview_contextual_menu_get_data_sync_id">Отримати ID синхр. даних</string>
+    <string name="revanced_webview_contextual_menu_get_visitor_data">Отримати дані відвідуваності</string>
+    <string name="revanced_webview_contextual_menu_refresh">Оновити</string>
+    <string name="revanced_webview_cookies">Куки</string>
+    <string name="revanced_webview_copy">Копія</string>
+    <string name="revanced_webview_data_sync_id">ID синхр. даних</string>
+    <string name="revanced_webview_toast_copy_success">%s у буфер обміну.</string>
+    <string name="revanced_webview_toast_empty">%s порожній.</string>
+    <string name="revanced_webview_toast_no_network">Перевірте підключення до Інтернету.</string>
+    <string name="revanced_webview_toast_unavailable">WebView недоступний.</string>
+    <string name="revanced_webview_visitor_data">Дані відвідуваності</string>
 </resources>

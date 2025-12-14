@@ -33,7 +33,7 @@ Toque aqui para saber mais sobre o DeArrow."</string>
     <string name="revanced_alt_thumbnail_dearrow_api_url_invalid_toast">URL da API DeArrow inválida.</string>
     <string name="revanced_alt_thumbnail_dearrow_api_url_summary">A URL do ponto final do cache de miniaturas DeArrow.</string>
     <string name="revanced_alt_thumbnail_dearrow_api_url_title">DeArrow API endpoint</string>
-    <string name="revanced_alt_thumbnail_dearrow_connection_toast_summary_off">Notificação flutuante não exibida se Derow não estiver disponível.</string>
+    <string name="revanced_alt_thumbnail_dearrow_connection_toast_summary_off">Notificação flutuante não exibida se DeArrow não estiver disponível.</string>
     <string name="revanced_alt_thumbnail_dearrow_connection_toast_summary_on">Notificação flutuante exibida se DeArrow não estiver disponível.</string>
     <string name="revanced_alt_thumbnail_dearrow_connection_toast_title">Mostrar notificação flutuante se a API não estiver disponível</string>
     <string name="revanced_alt_thumbnail_dearrow_error">DeArrow temporariamente indisponível. (código de status: %s)</string>
@@ -44,7 +44,7 @@ Toque aqui para saber mais sobre o DeArrow."</string>
     <string name="revanced_alt_thumbnail_options_entry_2">DeArrow &amp; Miniaturas originais</string>
     <string name="revanced_alt_thumbnail_options_entry_3">DeArrow &amp; Capturas estátícas</string>
     <string name="revanced_alt_thumbnail_options_entry_4">Capturas estáticas</string>
-    <string name="revanced_alt_thumbnail_player_title">Playlists do reprodutor, recomendações</string>
+    <string name="revanced_alt_thumbnail_player_title">Playlists do reprodutor &amp; recomendações</string>
     <string name="revanced_alt_thumbnail_search_title">Resultados de pesquisas</string>
     <string name="revanced_alt_thumbnail_stills">Capturas de vídeo estáticas</string>
     <string name="revanced_alt_thumbnail_stills_about_summary">As capturas estáticas são feitas do início / meio / fim de cada vídeo. Essas imagens são integradas ao YouTube e nenhuma API externa é usada.</string>
@@ -225,7 +225,7 @@ Limitação: O botão voltar na barra de ferramentas pode não funcionar."</stri
     <string name="revanced_disable_ambient_mode_summary_off">O modo ambiente está ativado.</string>
     <string name="revanced_disable_ambient_mode_summary_on">O modo ambiente está desativado.</string>
     <string name="revanced_disable_ambient_mode_title">Desativar o modo ambiente</string>
-    <string name="revanced_disable_auto_audio_tracks_summary_off">As faixas de áudio automáticas forçadas estão ativadas.</string>
+    <string name="revanced_disable_auto_audio_tracks_summary_off">"As faixas de áudio automáticas forçadas estão ativadas."</string>
     <string name="revanced_disable_auto_audio_tracks_summary_on">As faixas de áudio automáticas forçadas estão desativadas.</string>
     <string name="revanced_disable_auto_audio_tracks_summary_on_disclaimer">"As faixas de áudio automáticas forçadas estão desativadas.
 
@@ -468,15 +468,7 @@ Limitação: não funciona se o reprodutor estiver minimizado, no modo PiP ou em
     <string name="revanced_expand_video_description_summary_off">A descrição do vídeo é expandida manualmente.</string>
     <string name="revanced_expand_video_description_summary_on">A descrição do vídeo é expandida automaticamente.</string>
     <string name="revanced_expand_video_description_title">Expandir descrição do vídeo</string>
-    <string name="revanced_extended_settings_export_failed">Falha ao exportar configurações.</string>
-    <string name="revanced_extended_settings_export_success">As configurações foram exportadas com sucesso.</string>
-    <string name="revanced_extended_settings_export_summary">Exportar configurações para um arquivo.</string>
-    <string name="revanced_extended_settings_export_title">Exportar configurações</string>
-    <string name="revanced_extended_settings_import">Importar</string>
-    <string name="revanced_extended_settings_import_reset">Configurações redefinidas para o padrão.</string>
-    <string name="revanced_extended_settings_import_summary">Importar configurações de um arquivo salvo.</string>
-    <string name="revanced_extended_settings_import_title">Importar configurações</string>
-    <string name="revanced_extended_settings_title">RVX</string>
+    <string name="revanced_extended_audio_tracks_unavailable">Essa configuração está indisponível no momento. Para usar este recurso, mude \'Cliente padrão (Simular dados de streaming)\' para TV ou TV Simples.</string>
     <string name="revanced_external_downloader_dialog_title">Aplicativo de download externo</string>
     <string name="revanced_external_downloader_empty_warning">O nome do pacote não pode estar vazio</string>
     <string name="revanced_external_downloader_not_found_title">Aplicativo não instalado.</string>
@@ -489,6 +481,8 @@ Por favor, baixe %2$s do site."</string>
     <string name="revanced_external_downloader_other_item_hint">Digite o nome do pacote</string>
     <string name="revanced_external_downloader_package_name_playlist_summary">Nome do pacote do seu aplicativo de download externo instalado, como YTDLnis.</string>
     <string name="revanced_external_downloader_package_name_playlist_title">Nome do pacote do aplicativo de download de playlist</string>
+    <string name="revanced_external_downloader_package_name_video_long_press_summary">Nome do pacote do seu aplicativo de download externo instalado, como NewPipe ou YTDLnis, ao pressionar longamente.</string>
+    <string name="revanced_external_downloader_package_name_video_long_press_title">Nome do pacote do aplicativo de baixar vídeos por toque longo</string>
     <string name="revanced_external_downloader_package_name_video_summary">Nome do pacote do seu aplicativo de download externo instalado, como NewPipe ou YTDLnis.</string>
     <string name="revanced_external_downloader_package_name_video_title">Nome do pacote do aplicativo de download de vídeo</string>
     <string name="revanced_external_downloader_package_not_found_warning">"Não foi possível encontrar o aplicativo instalado com o nome do pacote: %s
@@ -496,7 +490,7 @@ Por favor, baixe %2$s do site."</string>
 Verifique se o nome do pacote está correto e se o aplicativo está instalado."</string>
     <string name="revanced_fix_hype_button_icon_summary_off">O ícone do botão Hypar está oculto.</string>
     <string name="revanced_fix_hype_button_icon_summary_on">O ícone do botão Hypar será exibido.</string>
-    <string name="revanced_fix_hype_button_icon_title">Corrigir ícone do botão Hypar</string>
+    <string name="revanced_fix_hype_button_icon_title">Corrigir ícone do botão ‘hype’</string>
     <string name="revanced_fix_hype_button_icon_user_dialog_message">"No YouTube '19.25.39' ou versões anteriores, o ícone Hypar fica oculto na barra de ação do vídeo e no painel de descrição do vídeo.
 
 Como solução alternativa, a versão do aplicativo é falsificada para 19.26.42 no endpoint '/get_watch' e no endpoint '/next'.
@@ -514,8 +508,15 @@ Isso depende da resposta que o aplicativo recebe do servidor.
 Se a configuração de 'Reprodução' estiver quebrada, ativá-la pode resolver o problema.
 
 Se a configuração de 'Reprodução' continuar quebrada mesmo após ativar ou desativar essa configuração, você deve limpar os dados do aplicativo."</string>
+    <string name="revanced_fix_swipe_tap_and_hold_speed_summary_off">A função de toque e segurar pode, por vezes, ser ativada mesmo que o usuário não toque e segure.</string>
+    <string name="revanced_fix_swipe_tap_and_hold_speed_summary_on">"A função de toque e segurar só ativa a velocidade quando o usuário toca e segura a tela.
+
+Problema conhecido: Às vezes, a sobreposição de deslizar aparece antes de alternar para o modo de tela cheia."</string>
+    <string name="revanced_fix_swipe_tap_and_hold_speed_title">Corrigir a velocidade dos controles de deslizar e de toque prolongado</string>
     <string name="revanced_fullscreen_ads_closed_toast">Os anúncios em tela cheia são fechados.</string>
     <string name="revanced_gemini_cancelled">Cancelado</string>
+    <string name="revanced_gemini_copy_success">Resumo copiado para a área de transferência</string>
+    <string name="revanced_gemini_error_already_running_summarize">Sua sumarização está em andamento.</string>
     <string name="revanced_gemini_loading_default">A carregar...</string>
     <string name="revanced_gemini_transcribe_subtitles_font_size_title">Tamanho da fonte das legendas</string>
     <string name="revanced_gemini_transcription_parse_button">Legendas</string>
@@ -553,9 +554,9 @@ Informação:
     <string name="revanced_hide_ask_button_summary_off">Botão \"Perguntar\" será exibido.</string>
     <string name="revanced_hide_ask_button_summary_on">Botão \"Perguntar\" ocultado.</string>
     <string name="revanced_hide_ask_button_title">Ocultar botão \"Perguntar\"</string>
-    <string name="revanced_hide_ask_section_summary_off">A seção de perguntas é mostrada</string>
-    <string name="revanced_hide_ask_section_summary_on">A seção de perguntas está oculta</string>
-    <string name="revanced_hide_ask_section_title">Ocultar Perguntar</string>
+    <string name="revanced_hide_ask_section_summary_off">A seção \"Pergunte\" é exibida.</string>
+    <string name="revanced_hide_ask_section_summary_on">A seção de perguntas está oculta.</string>
+    <string name="revanced_hide_ask_section_title">Ocultar seção de perguntas</string>
     <string name="revanced_hide_attributes_section_summary_off">As seções de lugares em destaque, jogos e música serão exibidas.</string>
     <string name="revanced_hide_attributes_section_summary_on">As seções de lugares em destaque, jogos e música estão ocultas.</string>
     <string name="revanced_hide_attributes_section_title">Ocultar seção de Atributos</string>
@@ -656,6 +657,9 @@ Limitação: Alguns links de pesquisa destacados que não possuem um estilo de t
     <string name="revanced_hide_comments_thanks_button_summary_off">O botão Obrigado é exibido.</string>
     <string name="revanced_hide_comments_thanks_button_summary_on">O botão Obrigado está oculto.</string>
     <string name="revanced_hide_comments_thanks_button_title">Ocultar botão Obrigado</string>
+    <string name="revanced_hide_community_button_summary_off">Botão de Comunidade está visível</string>
+    <string name="revanced_hide_community_button_summary_on">Botão de Comunidade está oculto</string>
+    <string name="revanced_hide_community_button_title">Ocultar botão Comunidade</string>
     <string name="revanced_hide_community_posts_channel_summary_off">Exibindo no canal.</string>
     <string name="revanced_hide_community_posts_channel_summary_on">Oculto no canal.</string>
     <string name="revanced_hide_community_posts_channel_title">Ocultar no canal</string>
@@ -665,9 +669,6 @@ Limitação: Alguns links de pesquisa destacados que não possuem um estilo de t
     <string name="revanced_hide_community_posts_subscriptions_summary_off">Exibido no feed de inscrições.</string>
     <string name="revanced_hide_community_posts_subscriptions_summary_on">Oculto no feed de inscrições.</string>
     <string name="revanced_hide_community_posts_subscriptions_title">Ocultar no feed de inscrições</string>
-    <string name="revanced_hide_contents_section_summary_off">A seção Como este conteúdo foi feito será exibida.</string>
-    <string name="revanced_hide_contents_section_summary_on">A seção Como este conteúdo foi feito está oculta.</string>
-    <string name="revanced_hide_contents_section_title">Ocultar seção de Conteúdo</string>
     <string name="revanced_hide_creator_store_shelf_summary_off">A prateleira da loja do criador abaixo dos vídeos será exibida.</string>
     <string name="revanced_hide_creator_store_shelf_summary_on">A prateleira da loja do criador abaixo dos vídeos está oculta.</string>
     <string name="revanced_hide_creator_store_shelf_title">Ocultar prateleira da loja do criador</string>
@@ -697,6 +698,15 @@ Limitação: Alguns links de pesquisa destacados que não possuem um estilo de t
     <string name="revanced_hide_expandable_shelf_summary_off">Os painéis expansíveis serão exibidos.</string>
     <string name="revanced_hide_expandable_shelf_summary_on">Os painéis expansíveis estão ocultos.</string>
     <string name="revanced_hide_expandable_shelf_title">Ocultar painéis expansíveis</string>
+    <string name="revanced_hide_explore_podcast_section_summary_off">A seção \"Explorar podcast\" é exibida.</string>
+    <string name="revanced_hide_explore_podcast_section_summary_on">A seção \"Explorar podcasts\" está oculta.</string>
+    <string name="revanced_hide_explore_podcast_section_title">Ocultar Explorar a seção de podcasts</string>
+    <string name="revanced_hide_featured_links_section_summary_off">A seção de links em destaque é exibida.</string>
+    <string name="revanced_hide_featured_links_section_summary_on">A seção de links em destaque está oculta.</string>
+    <string name="revanced_hide_featured_links_section_title">Ocultar seção de links em destaque</string>
+    <string name="revanced_hide_featured_videos_section_summary_off">A seção de vídeos em destaque é exibida.</string>
+    <string name="revanced_hide_featured_videos_section_summary_on">A seção de vídeos em destaque está oculta.</string>
+    <string name="revanced_hide_featured_videos_section_title">Ocultar seção de vídeos em destaque</string>
     <string name="revanced_hide_feed_captions_button_off">O botão de legendas será exibido.</string>
     <string name="revanced_hide_feed_captions_button_on">O botão de legendas está oculto.</string>
     <string name="revanced_hide_feed_captions_button_title">Ocultar botão de legendas no feed</string>
@@ -732,18 +742,27 @@ Limitação: Alguns links de pesquisa destacados que não possuem um estilo de t
     <string name="revanced_hide_handle_summary_off">O identificador será exibido.</string>
     <string name="revanced_hide_handle_summary_on">O identificador está oculto.</string>
     <string name="revanced_hide_handle_title">Ocultar identificador</string>
+    <string name="revanced_hide_how_this_was_made_section_summary_off">A seção \"Como este conteúdo foi criado\" é exibida.</string>
+    <string name="revanced_hide_how_this_was_made_section_summary_on">A seção \"Como este conteúdo foi criado\" está oculta.</string>
+    <string name="revanced_hide_how_this_was_made_section_title">Ocultar a seção \"Como este conteúdo foi criado\"</string>
     <string name="revanced_hide_hype_button_summary_off">O botão Hypar será exibido.</string>
     <string name="revanced_hide_hype_button_summary_on">O botão Hypar está oculto.</string>
     <string name="revanced_hide_hype_button_title">Ocultar botão Hypar</string>
+    <string name="revanced_hide_hype_points_section_summary_off">A seção de pontos de destaque é exibida.</string>
+    <string name="revanced_hide_hype_points_section_summary_on">A seção de pontos de hype está oculta.</string>
+    <string name="revanced_hide_hype_points_section_title">Ocultar seção de pontos de hype</string>
+    <string name="revanced_hide_hype_points_summary_off">Pontos de Hype estão visíveis</string>
+    <string name="revanced_hide_hype_points_summary_on">Pontos de Hype estão ocultos</string>
+    <string name="revanced_hide_hype_points_title">Ocultar pontos de Hype</string>
     <string name="revanced_hide_image_search_button_summary_off">O botão de busca de imagens será exibido.</string>
     <string name="revanced_hide_image_search_button_summary_on">O botão de busca de imagens está oculto.</string>
     <string name="revanced_hide_image_search_button_title">Ocultar botão de busca de imagem</string>
     <string name="revanced_hide_image_shelf_summary_off">Os painéis de imagens serão exibidos.</string>
     <string name="revanced_hide_image_shelf_summary_on">Os painéis de imagens estão ocultos.</string>
     <string name="revanced_hide_image_shelf_title">Ocultar painel de imagens</string>
-    <string name="revanced_hide_info_cards_section_summary_off">As seções de cartões de informação serão exibidas.</string>
-    <string name="revanced_hide_info_cards_section_summary_on">As seções de cartões de informações estão ocultas.</string>
-    <string name="revanced_hide_info_cards_section_title">Ocultar seções de cartões de informação</string>
+    <string name="revanced_hide_info_cards_section_summary_off">A seção de cartões informativos é exibida.</string>
+    <string name="revanced_hide_info_cards_section_summary_on">A seção de cartões informativos está oculta.</string>
+    <string name="revanced_hide_info_cards_section_title">Ocultar seção de cartões de informações</string>
     <string name="revanced_hide_info_cards_summary_off">Os cartões de informações serão exibidos.</string>
     <string name="revanced_hide_info_cards_summary_on">Os cartões de informações estão ocultos.</string>
     <string name="revanced_hide_info_cards_title">Ocultar cartões de informações</string>
@@ -946,9 +965,6 @@ Para exibir o menu de faixa de áudio:
     <string name="revanced_hide_playlist_button_summary_off">O botão salvar para lista de reprodução será exibido.</string>
     <string name="revanced_hide_playlist_button_summary_on">O botão salvar para lista de reprodução está oculto.</string>
     <string name="revanced_hide_playlist_button_title">Ocultar botão salvar para lista de reprodução</string>
-    <string name="revanced_hide_podcast_section_summary_off">As seções de podcast serão exibidas.</string>
-    <string name="revanced_hide_podcast_section_summary_on">As seções de podcast estão ocultas.</string>
-    <string name="revanced_hide_podcast_section_title">Ocultar seções de podcast</string>
     <string name="revanced_hide_preview_comment_off">A prévia do comentário será exibida.</string>
     <string name="revanced_hide_preview_comment_on">A prévia do comentário está oculta.</string>
     <string name="revanced_hide_preview_comment_title">Ocultar prévia de comentário</string>
@@ -1104,6 +1120,9 @@ Se o layout da tela do reprodutor mudar devido a alterações no lado do servido
     <string name="revanced_hide_shopping_links_summary_off">Os links de compras serão exibidos.</string>
     <string name="revanced_hide_shopping_links_summary_on">Os links de compras estão ocultos.</string>
     <string name="revanced_hide_shopping_links_title">Ocultar links de compras</string>
+    <string name="revanced_hide_shorts_auto_dubbed_label_summary_off">Rótulo dublado automaticamente está visível</string>
+    <string name="revanced_hide_shorts_auto_dubbed_label_summary_on">Rótulo dublado automaticamente está oculto</string>
+    <string name="revanced_hide_shorts_auto_dubbed_label_title">Ocultar etiqueta \"Dublado automaticamente\"</string>
     <string name="revanced_hide_shorts_buy_super_thanks_button_summary_off">O botão Comprar Super Obrigado é exibido.</string>
     <string name="revanced_hide_shorts_buy_super_thanks_button_summary_on">O botão Comprar Super Obrigado está oculto.</string>
     <string name="revanced_hide_shorts_buy_super_thanks_button_title">Ocultar botão Comprar Super Obrigado</string>
@@ -1140,6 +1159,9 @@ Se o layout da tela do reprodutor mudar devido a alterações no lado do servido
     <string name="revanced_hide_shorts_live_header_summary_off">O cabeçalho do chat ao vivo será exibido.\n\nO botão Voltar no cabeçalho não será ocultado.</string>
     <string name="revanced_hide_shorts_live_header_summary_on">O cabeçalho do chat ao vivo está oculto.\n\nO botão Voltar no cabeçalho não será ocultado.</string>
     <string name="revanced_hide_shorts_live_header_title">Ocultar o cabeçalho do chat ao vivo</string>
+    <string name="revanced_hide_shorts_live_preview_summary_off">Prévia ao vivo está sendo exibida</string>
+    <string name="revanced_hide_shorts_live_preview_summary_on">Prévia ao vivo está oculta</string>
+    <string name="revanced_hide_shorts_live_preview_title">Ocultar pré-visualização ao vivo</string>
     <string name="revanced_hide_shorts_location_button_summary_off">O botão de localização será exibido.</string>
     <string name="revanced_hide_shorts_location_button_summary_on">O botão localização está oculto.</string>
     <string name="revanced_hide_shorts_location_button_title">Ocultar botão localização</string>
@@ -1148,10 +1170,7 @@ Se o layout da tela do reprodutor mudar devido a alterações no lado do servido
     <string name="revanced_hide_shorts_navigation_bar_title">Ocultar barra de navegação</string>
     <string name="revanced_hide_shorts_new_posts_button_summary_off">O botão de novas postagens é exibido</string>
     <string name="revanced_hide_shorts_new_posts_button_summary_on">O botão de novas postagens está oculto</string>
-    <string name="revanced_hide_shorts_new_posts_button_title">Ocultar botão de novas postagens</string>
-    <string name="revanced_hide_shorts_paid_promotion_label_summary_off">O rótulo de promoção pago será exibido.</string>
-    <string name="revanced_hide_shorts_paid_promotion_label_summary_on">O rótulo de promoção pago está oculto.</string>
-    <string name="revanced_hide_shorts_paid_promotion_label_title">Ocultar rótulo de promoção paga</string>
+    <string name="revanced_hide_shorts_new_posts_button_title">Ocultar botão \"Novas publicações\"</string>
     <string name="revanced_hide_shorts_paused_header_summary_off">O cabeçalho pausado será exibido.</string>
     <string name="revanced_hide_shorts_paused_header_summary_on">O cabeçalho pausado está oculto.</string>
     <string name="revanced_hide_shorts_paused_header_title">Ocultar cabeçalho pausado</string>
@@ -1252,6 +1271,15 @@ Limitação: Os cabeçalhos oficiais nos resultados da pesquisa serão ocultados
     <string name="revanced_hide_stop_ads_button_summary_off">Botão Ocultar Anúncios será exibido.</string>
     <string name="revanced_hide_stop_ads_button_summary_on">Botão Ocultar Anúncios está ocultado.</string>
     <string name="revanced_hide_stop_ads_button_title">Ocultar anúncios durante paradas</string>
+    <string name="revanced_hide_store_button_summary_off">Botão de Loja está visível</string>
+    <string name="revanced_hide_store_button_summary_on">Botão de Loja está oculto</string>
+    <string name="revanced_hide_store_button_title">Ocultar botão de Loja</string>
+    <string name="revanced_hide_subscribe_button_in_channel_page_summary_off">Botão de Inscrever-se está visível</string>
+    <string name="revanced_hide_subscribe_button_in_channel_page_summary_on">Botão de Inscrever-se está oculto</string>
+    <string name="revanced_hide_subscribe_button_in_channel_page_title">Ocultar botão de Inscrever-se</string>
+    <string name="revanced_hide_subscribe_button_summary_off">O botão de Inscrição está visível</string>
+    <string name="revanced_hide_subscribe_button_summary_on">O botão de inscrição está oculto.</string>
+    <string name="revanced_hide_subscribe_button_title">Ocultar botão de inscrição</string>
     <string name="revanced_hide_subscribed_channels_bar_summary_off">A barra de canais inscritos será exibida.</string>
     <string name="revanced_hide_subscribed_channels_bar_summary_on">A barra de canais inscritos está oculta.</string>
     <string name="revanced_hide_subscribed_channels_bar_title">Ocultar barra de canais inscritos</string>
@@ -1282,6 +1310,11 @@ Limitação: Os cabeçalhos oficiais nos resultados da pesquisa serão ocultados
     <string name="revanced_hide_toolbar_notification_button_summary_off">O botão de notificação será exibido.</string>
     <string name="revanced_hide_toolbar_notification_button_summary_on">O botão de notificação está oculto.</string>
     <string name="revanced_hide_toolbar_notification_button_title">Ocultar botão de notificação</string>
+    <string name="revanced_hide_toolbar_search_button_summary_off">O botão de pesquisa é exibido.</string>
+    <string name="revanced_hide_toolbar_search_button_summary_on">"O botão de pesquisa está oculto.
+
+Esta configuração pode não funcionar se a barra de pesquisa ampla estiver ativada."</string>
+    <string name="revanced_hide_toolbar_search_button_title">Ocultar botão de pesquisa</string>
     <string name="revanced_hide_transcript_section_summary_off">As seções de transcrição serão exibidas.</string>
     <string name="revanced_hide_transcript_section_summary_on">As seções de transcrição estão ocultas.</string>
     <string name="revanced_hide_transcript_section_title">Ocultar seções de transcrição</string>
@@ -1318,15 +1351,9 @@ Limitações:
     <string name="revanced_hide_view_products_summary_off">O banner de produtos será exibido.</string>
     <string name="revanced_hide_view_products_summary_on">O banner de produtos está oculto.</string>
     <string name="revanced_hide_view_products_title">Ocultar visualização de banner de produtos</string>
-    <string name="revanced_hide_visit_community_button_summary_off">O botão Visitar Comunidade será exibido.</string>
-    <string name="revanced_hide_visit_community_button_summary_on">O botão Visitar Comunidade está oculto.</string>
-    <string name="revanced_hide_visit_community_button_title">Ocultar botão Visitar Comunidade</string>
-    <string name="revanced_hide_visit_store_button_summary_off">O botão Visitar loja será exibido.</string>
-    <string name="revanced_hide_visit_store_button_summary_on">O botão Visitar loja está oculto.</string>
-    <string name="revanced_hide_visit_store_button_title">Ocultar botão Visitar loja</string>
-    <string name="revanced_hide_visual_spacers_summary_off">Os espaçadores visuais serão exibidos.</string>
-    <string name="revanced_hide_visual_spacers_summary_on">Os espaçadores visuais estão ocultos.</string>
-    <string name="revanced_hide_visual_spacers_title">Ocultar espaçadores visuais</string>
+    <string name="revanced_hide_visual_spacer_summary_off">Espaçador visual está visível</string>
+    <string name="revanced_hide_visual_spacer_summary_on">Espaçador visual está oculto</string>
+    <string name="revanced_hide_visual_spacer_title">Ocultar espaçador visual</string>
     <string name="revanced_hide_voice_search_button_summary_off">O botão de pesquisa por voz será exibido.</string>
     <string name="revanced_hide_voice_search_button_summary_on">O botão de pesquisa por voz está oculto.</string>
     <string name="revanced_hide_voice_search_button_title">Ocultar botão de pesquisa por voz</string>
@@ -1362,7 +1389,7 @@ Se um Doodle do YouTube estiver sendo exibido na sua região e essa configuraç�
     <string name="revanced_keep_landscape_mode_timeout_summary">A quantidade de milissegundos que o modo paisagem é forçado.</string>
     <string name="revanced_keep_landscape_mode_timeout_title">Tempo limite para manter o modo paisagem</string>
     <string name="revanced_keep_landscape_mode_title">Manter o modo paisagem</string>
-    <string name="revanced_language_AM">"Amárico
+    <string name="revanced_language_AM">"Aramaico
 <small>አማርኛ</small>"</string>
     <string name="revanced_language_AR">"Árabe
 <small>العربية</small>"</string>
@@ -1613,7 +1640,6 @@ Para exibir o botão nativo para baixar a lista de reprodução, ative 'Falsific
     <string name="revanced_preference_category_import_export_as_text">Importar / Exportar como texto</string>
     <string name="revanced_preference_category_js">JavaScript</string>
     <string name="revanced_preference_category_keyword_filter">Filtro por palavras-chave</string>
-    <string name="revanced_preference_category_no_auth">Sem Autenticação</string>
     <string name="revanced_preference_category_others">Outros</string>
     <string name="revanced_preference_category_overlay_buttons">Botões de ação rápida</string>
     <string name="revanced_preference_category_patch_information">Informações do patch</string>
@@ -1719,7 +1745,7 @@ Para exibir o botão nativo para baixar a lista de reprodução, ative 'Falsific
     <string name="revanced_queue_manager_fetch_succeeded_save">Fila salva com sucesso em \'%s\'.</string>
     <string name="revanced_queue_manager_open_queue">Abrir fila</string>
     <string name="revanced_queue_manager_queue">Fila</string>
-    <string name="revanced_queue_manager_remove_from_queue">Remover da lista</string>
+    <string name="revanced_queue_manager_remove_from_queue">Remover da fila</string>
     <string name="revanced_queue_manager_remove_from_queue_and_open_queue">Remover da fila e abrir a fila</string>
     <string name="revanced_queue_manager_remove_from_queue_and_reload_video">Remover da fila e recarregar vídeo</string>
     <string name="revanced_queue_manager_remove_queue">Remover fila</string>
@@ -1741,11 +1767,11 @@ Use-o apenas para fins de depuração."</string>
 Título
 ══════════════
 %2$s"</string>
-    <string name="revanced_queue_manager_video_information_user_dialog_message">"Canalização
+    <string name="revanced_queue_manager_video_information_user_dialog_message">"Canal
 ══════════════
 %1$s
 
-Títulos
+Título
 ══════════════
 %2$s
 
@@ -1798,6 +1824,13 @@ Isso não ignora a restrição de idade, apenas aceita isso automaticamente."</s
     <string name="revanced_replace_channel_handle_summary_off">O identificador do canal é usado.</string>
     <string name="revanced_replace_channel_handle_summary_on">O nome do canal é usado.</string>
     <string name="revanced_replace_channel_handle_title">Substitua o identificador do canal</string>
+    <string name="revanced_replace_navigation_button_summary">Substitui o botão de navegação pelo botão de pesquisa.</string>
+    <string name="revanced_replace_navigation_button_target_entry_home">Tela inicial</string>
+    <string name="revanced_replace_navigation_button_target_entry_notifications">Notificações</string>
+    <string name="revanced_replace_navigation_button_target_entry_shorts">Shorts</string>
+    <string name="revanced_replace_navigation_button_target_entry_subscriptions">Assinaturas</string>
+    <string name="revanced_replace_navigation_button_target_title">Substituir botão de navegação</string>
+    <string name="revanced_replace_navigation_button_title">Substituir botão de navegação</string>
     <string name="revanced_replace_time_stamp_action_summary_off">Toque para mostrar o tempo restante.</string>
     <string name="revanced_replace_time_stamp_action_summary_on">Toque para abrir o menu flutuante de velocidade de reprodução ou de qualidade de vídeo.</string>
     <string name="revanced_replace_time_stamp_action_title">Substituir ação da marcação de tempo</string>
@@ -1858,7 +1891,7 @@ Clique para ver como emitir uma chave de API."</string>
     <string name="revanced_ryd_failure_generic">Deslikes indisponível (%s).</string>
     <string name="revanced_ryd_failure_ryd_enabled_while_playing_video_then_user_voted">Recarregue o vídeo para votar usando o Return YouTube Dislike</string>
     <string name="revanced_ryd_shorts_summary_off">Dislikes ocultos no Shorts.</string>
-    <string name="revanced_ryd_shorts_summary_on">Dislikes exibidos no Shorts. %s</string>
+    <string name="revanced_ryd_shorts_summary_on">Dislikes exibidos no Shorts.</string>
     <string name="revanced_ryd_shorts_summary_on_disclaimer">"Exibindo dislikes em Shorts.
 
 Limitação: Dislikes pode não aparecer no modo incógnito."</string>
@@ -1882,8 +1915,8 @@ Limitação: Dislikes pode não aparecer no modo incógnito."</string>
     <string name="revanced_sb_api_url_invalid">URL da API é inválida.</string>
     <string name="revanced_sb_api_url_reset">URL da API redefinida.</string>
     <string name="revanced_sb_appearance_category">Aparência</string>
-    <string name="revanced_sb_auto_hide_skip_button_duration">Duração do botão Pular</string>
-    <string name="revanced_sb_auto_hide_skip_button_duration_sum">Por quanto tempo mostrar os botões de pular e pular para destaque antes de ocultar automaticamente</string>
+    <string name="revanced_sb_auto_hide_skip_button_duration">Pular duração do botão</string>
+    <string name="revanced_sb_auto_hide_skip_button_duration_sum">Quanto tempo para mostrar os botões de pular e pular para destaque antes de sair automaticamente.</string>
     <string name="revanced_sb_color_changed">Cor alterada.</string>
     <string name="revanced_sb_color_dot_label">Cor:</string>
     <string name="revanced_sb_color_invalid">Código de cor inválido.</string>
@@ -1926,9 +1959,9 @@ Limitação: Dislikes pode não aparecer no modo incógnito."</string>
     <string name="revanced_sb_general_skipcount">Ativar rastreamento de contagem de pulos</string>
     <string name="revanced_sb_general_skipcount_sum_off">O rastreamento de contagem de pulos não está ativado.</string>
     <string name="revanced_sb_general_skipcount_sum_on">Permite que a classificação do SponsorBlock saiba quanto tempo é economizado. Uma mensagem é enviada para a tabela de classificação sempre que um segmento é ignorado.</string>
-    <string name="revanced_sb_general_skiptoast">Mostrar aviso de desfazer pulo</string>
-    <string name="revanced_sb_general_skiptoast_sum_off">A notificação não é exibida</string>
-    <string name="revanced_sb_general_skiptoast_sum_on">O aviso é exibido quando um segmento é pulado automaticamente. Toque na notificação de aviso para desfazer o pulo</string>
+    <string name="revanced_sb_general_skiptoast">Mostrar botão de desfazer</string>
+    <string name="revanced_sb_general_skiptoast_sum_off">Uma notificação flutuante não será exibida.</string>
+    <string name="revanced_sb_general_skiptoast_sum_on">Notificação flutuante é mostrada quando um segmento é pulado automaticamente. Toque na notificação flutuante para desfazer o pulo.</string>
     <string name="revanced_sb_general_time_without">Exibir duração do vídeo sem segmentos</string>
     <string name="revanced_sb_general_time_without_sum_off">Exibindo duração total do vídeo.</string>
     <string name="revanced_sb_general_time_without_sum_on">Duração do vídeo sem os segmentos, exibido entre parênteses ao lado da duração total do vídeo.</string>
@@ -1998,6 +2031,7 @@ Pronto para enviar?"</string>
     <string name="revanced_sb_settings_import_successful">Configurações importadas com sucesso.</string>
     <string name="revanced_sb_settings_revanced_export_user_id_warning">Suas configurações contêm um id de usuário SponsorBlock particular.\n\nSeu id de usuário é como uma senha e nunca deve ser compartilhada.\n</string>
     <string name="revanced_sb_settings_revanced_export_user_id_warning_dismiss">Não exibir novamente</string>
+    <string name="revanced_sb_share_copy_settings_success">Configurações copiadas para a área de transferência.</string>
     <string name="revanced_sb_skip_automatically">Pular automaticamente</string>
     <string name="revanced_sb_skip_automatically_once">Pular automaticamente uma vez</string>
     <string name="revanced_sb_skip_button_compact">Pular</string>
@@ -2076,8 +2110,8 @@ Pronto para enviar?"</string>
     <string name="revanced_sb_toast_on_connection_error_summary_off">Uma notificação flutuante não é exibida se o SponsorBlock não está disponível.</string>
     <string name="revanced_sb_toast_on_connection_error_summary_on">Uma notificação flutuante é exibida se o SponsorBlock não está disponível.</string>
     <string name="revanced_sb_toast_on_connection_error_title">Exibir uma notificação flutuante se a API não estiver disponível</string>
-    <string name="revanced_sb_toast_on_skip_duration">Duração da notificação de pular</string>
-    <string name="revanced_sb_toast_on_skip_duration_sum">Quanto tempo para exibir o toast de desfazer pular</string>
+    <string name="revanced_sb_toast_on_skip_duration">Pular duração da notificação flutuante</string>
+    <string name="revanced_sb_toast_on_skip_duration_sum">Mostrar a notificação flutuante de desfazer por quanto tempo.</string>
     <string name="revanced_sb_vote_category">Alterar categoria</string>
     <string name="revanced_sb_vote_downvote">Voto negativo</string>
     <string name="revanced_sb_vote_failed_forbidden">Não foi possível votar no segmento: %s.</string>
@@ -2222,6 +2256,7 @@ Limitação: Título do vídeo desaparece quando clicado."</string>
     <string name="revanced_spoof_app_version_target_entry_19_28_42">19.28.42 - Restaurar o cabeçalho antigo da playlist</string>
     <string name="revanced_spoof_app_version_target_entry_19_33_37">19.33.37 - Restaurar painel flutuante antigo de velocidade de reprodução</string>
     <string name="revanced_spoof_app_version_target_entry_20_05_46">20.05.46 - Restaurar funcionalidade de Transcrição</string>
+    <string name="revanced_spoof_app_version_target_entry_20_13_41">20.13.41 - Restaurar a barra de ação de vídeo não recolhida</string>
     <string name="revanced_spoof_app_version_target_entry_title">Versão da falsificação do aplicativo</string>
     <string name="revanced_spoof_app_version_target_invalid_toast">Versão da falsificação do app inválida: %s.</string>
     <string name="revanced_spoof_app_version_target_summary">Digite a versão do app para falsificação</string>
@@ -2239,42 +2274,19 @@ Informação:
 • Alta qualidade pode estar desbloqueada em alguns vídeos que requerem altas dimensões do dispositivo, mas não todos os vídeos.
 • Esta configuração não está disponível se 'Dados de transmissão falsos' está ativado."</string>
     <string name="revanced_spoof_device_dimensions_title">Falsificar dimensões do dispositivo</string>
-    <string name="revanced_spoof_streaming_data_audio_track_button_summary_off">O botão de faixa de áudio não é exibido.</string>
-    <string name="revanced_spoof_streaming_data_audio_track_button_summary_on">"O botão de faixa de áudio é exibido quando o cliente usado para buscar dados de transmissão é 'Android VR', 'Mobile Web' ou 'visionOS'."</string>
-    <string name="revanced_spoof_streaming_data_audio_track_button_title">Exibir botão de faixa de áudio</string>
-    <string name="revanced_spoof_streaming_data_audio_track_button_user_dialog_message">"Pré-requisitos:
-• O cliente usado para buscar os dados de transmissão é 'Android VR', 'Mobile Web', 'iPadOS' ou 'visionOS'.
-• Um vídeo com multiplas faixas de áudio está sendo reproduzido.
-
-Problemas conhecidos:
-• Se o idioma do aplicativo for alterado nas configurações do YouTube e o aplicativo não for reiniciado, o idioma usado na caixa de diálogo da faixa de áudio poderá não mudar.
-• Às vezes, o idioma errado é selecionado na caixa de diálogo da faixa de áudio.
-• Algumas faixas de áudio, como 'Inglês descritivo', não são suportadas.
-
-Esse recurso ainda está em desenvolvimento, portanto pode quebrar a qualquer momento devido a alterações no lado do servidor."</string>
     <string name="revanced_spoof_streaming_data_client_entry_android_creator">"Android Studio
 <small>(Login necessário)</small>"</string>
+    <string name="revanced_spoof_streaming_data_client_entry_android_no_sdk">"&lt;small&gt;(Sem SDK)&lt;/pequeno&gt;"</string>
     <string name="revanced_spoof_streaming_data_client_entry_android_vr">"Android VR
 <small>(Sem Autenticação)</small>"</string>
-    <string name="revanced_spoof_streaming_data_client_entry_ipados">"iPadOS
-<small>(Desatualizado, Sem Autenticação)</small>"</string>
-    <string name="revanced_spoof_streaming_data_client_entry_mweb">"Mobile Web
-<small>(WIP, Sem Autenticação)</small>"</string>
     <string name="revanced_spoof_streaming_data_client_entry_tv">TV</string>
-    <string name="revanced_spoof_streaming_data_client_entry_tv_simply_no_potoken">"TV Simples
-<small>(Sem PoToken)</small>"</string>
+    <string name="revanced_spoof_streaming_data_client_entry_tv_legacy">"TV
+<small>(Legado)</small>"</string>
     <string name="revanced_spoof_streaming_data_client_entry_visionos">"visionOS
 <small>(Não lançado, Sem Autenticação)</small>"</string>
     <string name="revanced_spoof_streaming_data_default_client_title">Cliente padrão</string>
     <string name="revanced_spoof_streaming_data_failed_forbidden">Não foi possível obter nenhum fluxo de cliente.</string>
     <string name="revanced_spoof_streaming_data_failed_forbidden_suggestion">Tente alterar o cliente padrão para TV.</string>
-    <string name="revanced_spoof_streaming_data_ios_force_avc_summary_off">O codec de vídeo é determinado automaticamente.</string>
-    <string name="revanced_spoof_streaming_data_ios_force_avc_summary_on">O codec de vídeo é forçado para AVC (H.264).</string>
-    <string name="revanced_spoof_streaming_data_ios_force_avc_title">Forçar iOS AVC (H.264)</string>
-    <string name="revanced_spoof_streaming_data_ios_force_avc_user_dialog_message">"Ativar isso pode melhorar a duração da bateria e corrigir travamentos na reprodução.
-
-O AVC tem uma resolução máxima de 1080p, o codec de áudio Opus não está disponível e a reprodução de vídeo usará mais dados da internet do que VP9 ou AV1."</string>
-    <string name="revanced_spoof_streaming_data_no_auth_language_title">Idioma padrão de áudio</string>
     <string name="revanced_spoof_streaming_data_prioritize_video_quality_summary_off">Os codecs de vídeo são priorizados.</string>
     <string name="revanced_spoof_streaming_data_prioritize_video_quality_summary_on">A qualidade de vídeo é priorizada.</string>
     <string name="revanced_spoof_streaming_data_prioritize_video_quality_title">Priorizar qualidade de vídeo</string>
@@ -2323,8 +2335,13 @@ Exemplo 2:
 • O volume estável não está disponível.
 • Os vídeos para crianças podem não reproduzir quando desconectado ou em modo anônimo.
 • 1080p+, AV1 e HDR não são suportados."</string>
+    <string name="revanced_spoof_streaming_data_side_effects_android_no_sdk">O vídeo pode parar em 1:00 ou pode não estar disponível em algumas regiões.</string>
     <string name="revanced_spoof_streaming_data_side_effects_android_unplugged">"• O menu de faixa de áudio está faltando."</string>
     <string name="revanced_spoof_streaming_data_side_effects_android_vr">"• O menu de faixa de áudio não está disponível.
+• O volume estável não está disponível.
+• Os vídeos para crianças podem não reproduzir quando desconectado ou em modo anônimo."</string>
+    <string name="revanced_spoof_streaming_data_side_effects_android_vr_auth">"• O menu de faixa de áudio não está disponível.
+• Desativar faixas de áudio automáticas forçadas não estão disponíveis.
 • O volume estável não está disponível.
 • Os vídeos para crianças podem não reproduzir quando desconectado ou em modo anônimo."</string>
     <string name="revanced_spoof_streaming_data_side_effects_ios">• Pode haver problemas de reprodução (PoToken necessário).</string>
@@ -2340,6 +2357,10 @@ Exemplo 2:
 • O vídeo pode começar tarde."</string>
     <string name="revanced_spoof_streaming_data_side_effects_title">Efeitos colaterais da falsificação</string>
     <string name="revanced_spoof_streaming_data_side_effects_tv">"• Se a desofuscação falhar, a reprodução poderá falhar.
+• Às vezes, o vídeo não será reproduzido mesmo após 10 segundos, caso em que você precisará clicar no botão recarregar vídeo.
+• O vídeo pode começar tarde."</string>
+    <string name="revanced_spoof_streaming_data_side_effects_tv_simply_no_potoken">"• Se a desofuscação falhar, a reprodução poderá falhar.
+• Algumas contas podem exigir um PoToken, caso em que a reprodução falhará.
 • Às vezes, o vídeo não será reproduzido mesmo após 10 segundos, caso em que você precisará clicar no botão recarregar vídeo.
 • O vídeo pode começar tarde."</string>
     <string name="revanced_spoof_streaming_data_side_effects_unknown">• Desconhecido</string>
@@ -2398,8 +2419,18 @@ Entre os clientes JavaScript, o cliente recomendado é TV."</string>
 • É altamente dependente do servidor, e o sucesso ou a falha da desobfuscação depende do JavaScript do reprodutor usado atualmente no servidor.
 • Se você estiver tendo problemas com o cliente JavaScript, tente desativar isto primeiro."</string>
     <string name="revanced_spoof_streaming_data_use_latest_player_js_title">Use JavaScript do reprodutor mais recente</string>
+    <string name="revanced_spoof_streaming_data_use_yt_dlp_ejs_summary_off">"O extrator SmartTube é usado.
+
+• O player de JavaScript para a desofuscação não está atualizado.
+• Esta opção será descontinuada pelos servidores num futuro próximo."</string>
+    <string name="revanced_spoof_streaming_data_use_yt_dlp_ejs_summary_on">"JavaScript externo é usado para yt-dlp (yt-dlp-ejs).
+
+• O player de JavaScript para desofuscar é mantido em dia.
+• Pode levar de 5 até 15 segundos para o vídeo iniciar."</string>
     <string name="revanced_spoof_streaming_data_use_yt_dlp_ejs_title">Usar yt-dlp ejs (WIP)</string>
     <string name="revanced_spoof_streaming_data_user_dialog_message">Desativar esta configuração pode causar problemas de reprodução de vídeo.</string>
+    <string name="revanced_spoof_streaming_data_vr_auth_token_about_summary">Clique para ver como obter um token de autenticação.</string>
+    <string name="revanced_spoof_streaming_data_vr_auth_token_about_title">Sobre o Android VR Autenticação</string>
     <string name="revanced_swipe_brightness_summary_off">O brilho da tela inteira está desativado</string>
     <string name="revanced_swipe_brightness_summary_on">"A função deslizar para aumentar o brilho em tela cheia está ativada.
 
@@ -2410,7 +2441,7 @@ Ajuste o brilho deslizando verticalmente no lado esquerdo da tela."</string>
     <string name="revanced_swipe_gestures_lock_mode_title">Gestos de deslize no modo \'Tela de bloqueio\'</string>
     <string name="revanced_swipe_haptic_feedback_summary_off">O feedback tátil está desativado.</string>
     <string name="revanced_swipe_haptic_feedback_summary_on">O feedback tátil está ativado.</string>
-    <string name="revanced_swipe_haptic_feedback_title">Habilitar feedback tátil</string>
+    <string name="revanced_swipe_haptic_feedback_title">Ativar retorno tátil</string>
     <string name="revanced_swipe_lowest_value_enable_auto_brightness_overlay_text">Auto</string>
     <string name="revanced_swipe_lowest_value_enable_auto_brightness_summary_off">O valor mais baixo do gesto de brilho não ativa o brilho automático.</string>
     <string name="revanced_swipe_lowest_value_enable_auto_brightness_summary_on">O menor valor do gesto de brilho ativa o brilho automático.</string>
@@ -2438,11 +2469,11 @@ Ajuste o brilho deslizando verticalmente no lado esquerdo da tela."</string>
     <string name="revanced_swipe_overlay_timeout_title">Tempo limite da sobreposição de gestos</string>
     <string name="revanced_swipe_press_to_engage_summary_off">Pressionar para deslizar está desativado.</string>
     <string name="revanced_swipe_press_to_engage_summary_on">Pressionar para deslizar está ativado.</string>
-    <string name="revanced_swipe_press_to_engage_title">Habilitar gesto de pressionar para deslizar</string>
+    <string name="revanced_swipe_press_to_engage_title">Ativar gesto de pressionar para deslizar</string>
     <string name="revanced_swipe_save_and_restore_brightness_summary_off">Não salve e restaure o brilho ao sair ou entrar em tela cheia.</string>
     <string name="revanced_swipe_save_and_restore_brightness_summary_on">Salvar e restaurar o brilho ao sair ou entrar em tela cheia.</string>
     <string name="revanced_swipe_save_and_restore_brightness_title">Salvar e restaurar o brilho</string>
-    <string name="revanced_swipe_text_overlay_size_invalid_toast">O tamanho do texto para a sobreposição de deslizar deve estar entre 1-30.</string>
+    <string name="revanced_swipe_text_overlay_size_invalid_toast">O tamanho do texto para a sobreposição de deslizar deve estar entre 1–30.</string>
     <string name="revanced_swipe_text_overlay_size_summary">O tamanho do texto para a sobreposição de deslizar deve estar entre 1–30.</string>
     <string name="revanced_swipe_text_overlay_size_title">Tamanho do texto de sobreposição de deslize</string>
     <string name="revanced_swipe_threshold_summary">O limite para que o deslize ocorra.</string>
@@ -2454,22 +2485,16 @@ Ajuste o brilho deslizando verticalmente no lado esquerdo da tela."</string>
     <string name="revanced_swipe_volume_summary_on">"O recurso de deslizar o volume em tela cheia está ativado.
 
 Ajuste o volume deslizando verticalmente no lado direito da tela."</string>
-    <string name="revanced_swipe_volume_title">Habilitar gesto de volume</string>
+    <string name="revanced_swipe_volume_title">Ativar gesto de volume</string>
     <string name="revanced_switch_create_with_notifications_button_summary">"Alterne as posições do botão de criação e do botão de notificação falsificando as informações do dispositivo.
 
 • Mesmo que você altere esta configuração, ela poderá não entrar em vigor até que você reinicie o dispositivo.
 • Desativar esta configuração carrega mais anúncios do lado do servidor.
 • Você deve desativar esta configuração para tornar os anúncios em vídeo visíveis."</string>
     <string name="revanced_switch_create_with_notifications_button_summary_off">O botão criar não está alternado com o botão Notificações.</string>
-    <string name="revanced_switch_create_with_notifications_button_summary_on">"O botão criar é alternado com o botão notificações.
-
-Nota: Ativar isso também oculta anúncios de vídeo à força."</string>
+    <string name="revanced_switch_create_with_notifications_button_summary_on">O botão Criar foi trocado com o botão Notificações.</string>
     <string name="revanced_switch_create_with_notifications_button_title">Alternar criar com notificações</string>
-    <string name="revanced_switch_create_with_notifications_button_user_dialog_message">"Desativar isso pode carregar mais anúncios do servidor.
-
-Além disso, os anúncios não serão mais bloqueados no Shorts.
-
-Se essa configuração não surtir efeito, tente alternar para o modo anônimo."</string>
+    <string name="revanced_switch_create_with_notifications_button_user_dialog_message">Se essa configuração não surtir efeito, tente alternar para o modo de navegação anônima.</string>
     <string name="revanced_theme_default">Padrão</string>
     <string name="revanced_third_party_youtube_music_dialog_title">RVX Music</string>
     <string name="revanced_third_party_youtube_music_not_installed_dialog_title">Aviso</string>
@@ -2533,7 +2558,7 @@ Aviso: Cookies emitidos sem login podem ser inválidos ou levar algum tempo para
     <string name="revanced_webview_toast_copy_success">%s copiado para a área de transferência.</string>
     <string name="revanced_webview_toast_empty">%s está vazio.</string>
     <string name="revanced_webview_toast_no_network">Por favor, verifique sua conexão com a internet.</string>
-    <string name="revanced_webview_toast_unavailable">O WebeView não está disponível.</string>
+    <string name="revanced_webview_toast_unavailable">O WebView não está disponível.</string>
     <string name="revanced_webview_visitor_data">Dados de Visitante</string>
     <string name="revanced_whitelist_add_failed">Falha ao adicionar o canal \'%1$s\' à lista branca de %2$s.</string>
     <string name="revanced_whitelist_added">O canal \'%1$s\' foi adicionado à lista branca de %2$s.</string>

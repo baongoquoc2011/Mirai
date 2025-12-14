@@ -228,8 +228,7 @@
     <string name="revanced_disable_ambient_mode_summary_off">Кінематографічне освітлення увімкнено.</string>
     <string name="revanced_disable_ambient_mode_summary_on">Кінематографічне освітлення вимкнено.</string>
     <string name="revanced_disable_ambient_mode_title">Вимкнути кінематографічне освітлення</string>
-    <string name="revanced_disable_auto_audio_tracks_not_available">Щоб скористатися цією функцією, змініть \'Основний клієнт (Підробка даних трансляції)\' на TV, Простий TV або iOS TV.</string>
-    <string name="revanced_disable_auto_audio_tracks_summary_off">Примусові автоматичні звукові доріжки увімкнено.</string>
+    <string name="revanced_disable_auto_audio_tracks_summary_off">"Примусові автоматичні звукові доріжки увімкнено."</string>
     <string name="revanced_disable_auto_audio_tracks_summary_on">Примусові автоматичні звукові доріжки вимкнено.</string>
     <string name="revanced_disable_auto_audio_tracks_summary_on_disclaimer">"Примусові автоматичні звукові доріжки вимкнено.
 
@@ -479,15 +478,6 @@
 
 Примітка:
 • iOS TV недоступний у деяких регіонах, і в цьому випадку це налаштування може все ще не працювати."</string>
-    <string name="revanced_extended_settings_export_failed">Не вдалося експортувати налаштування.</string>
-    <string name="revanced_extended_settings_export_success">Налаштування було вдало експортовано.</string>
-    <string name="revanced_extended_settings_export_summary">Експорт налаштувань у файл.</string>
-    <string name="revanced_extended_settings_export_title">Експортувати налаштування</string>
-    <string name="revanced_extended_settings_import">Імпортувати</string>
-    <string name="revanced_extended_settings_import_reset">Налаштування скинуто до стандартних.</string>
-    <string name="revanced_extended_settings_import_summary">Імпорт налаштувань зі збереженого файлу.</string>
-    <string name="revanced_extended_settings_import_title">Імпортувати налаштування</string>
-    <string name="revanced_extended_settings_title">RVX</string>
     <string name="revanced_external_downloader_dialog_title">Зовнішній завантажувач</string>
     <string name="revanced_external_downloader_empty_warning">Ім\'я пакета не може бути порожнім</string>
     <string name="revanced_external_downloader_not_found_title">Додаток не встановлений.</string>
@@ -527,6 +517,11 @@
 Якщо налаштування 'Відтворення' порушене, увімкнення цього налаштування може вирішити проблему.
 
 Якщо налаштування 'Відтворення' не працює навіть після увімкнення або вимкнення цього налаштування, слід очистити дані програми."</string>
+    <string name="revanced_fix_swipe_tap_and_hold_speed_summary_off">Натискання і утримання для швидкості може іноді активовуватись, навіть якщо користувач не натискав і утримував.</string>
+    <string name="revanced_fix_swipe_tap_and_hold_speed_summary_on">"Натискання і утримання для швидкості активовується тільки коли користувач натискає і утримує.
+
+Відома проблема: Іноді жест з'являється перед переходом в повноекранний режим."</string>
+    <string name="revanced_fix_swipe_tap_and_hold_speed_title">Виправити жест керування швидкістю натисканням і утриманням</string>
     <string name="revanced_fullscreen_ads_closed_toast">Повноекранну рекламу закрито.</string>
     <string name="revanced_gemini_cancelled">Скасовано</string>
     <string name="revanced_gemini_copy_success">Підсумок скопійовано в буфер обміну.</string>
@@ -594,9 +589,9 @@
     <string name="revanced_hide_ask_button_summary_off">Кнопку Запитати показується.</string>
     <string name="revanced_hide_ask_button_summary_on">Кнопку Запитати приховано.</string>
     <string name="revanced_hide_ask_button_title">Приховати кнопку Запитати</string>
-    <string name="revanced_hide_ask_section_summary_off">Секція \"Запитати\" показується</string>
-    <string name="revanced_hide_ask_section_summary_on">Секцію \"Запитати\" приховано</string>
-    <string name="revanced_hide_ask_section_title">Приховати \"Запитати\"</string>
+    <string name="revanced_hide_ask_section_summary_off">Секцію Запитати показується.</string>
+    <string name="revanced_hide_ask_section_summary_on">Секцію Запитати приховано.</string>
+    <string name="revanced_hide_ask_section_title">Приховати секцію Запитати</string>
     <string name="revanced_hide_attributes_section_summary_off">Секції Місця на відео, Ігри, Музика та Люди згадували показується.</string>
     <string name="revanced_hide_attributes_section_summary_on">Секції Місця на відео, Ігри, Музика та Люди згадували приховано.</string>
     <string name="revanced_hide_attributes_section_title">Приховати секції атрибутів</string>
@@ -697,6 +692,9 @@
     <string name="revanced_hide_comments_thanks_button_summary_off">Кнопку Дякую показується.</string>
     <string name="revanced_hide_comments_thanks_button_summary_on">Кнопку Дякую приховано.</string>
     <string name="revanced_hide_comments_thanks_button_title">Приховати кнопку Дякую</string>
+    <string name="revanced_hide_community_button_summary_off">Кнопку Спільнота показується.</string>
+    <string name="revanced_hide_community_button_summary_on">Кнопку Спільнота приховано.</string>
+    <string name="revanced_hide_community_button_title">Приховати кнопку Спільнота</string>
     <string name="revanced_hide_community_posts_channel_summary_off">Показується в каналі.</string>
     <string name="revanced_hide_community_posts_channel_summary_on">Приховано в каналі.</string>
     <string name="revanced_hide_community_posts_channel_title">Приховати у каналі</string>
@@ -706,9 +704,6 @@
     <string name="revanced_hide_community_posts_subscriptions_summary_off">Показується в стрічці підписок.</string>
     <string name="revanced_hide_community_posts_subscriptions_summary_on">Приховано в стрічці підписок.</string>
     <string name="revanced_hide_community_posts_subscriptions_title">Приховати у стрічці підписок</string>
-    <string name="revanced_hide_contents_section_summary_off">Секцію Як створювався цей контент показується.</string>
-    <string name="revanced_hide_contents_section_summary_on">Секцію Як створювався цей контент приховано.</string>
-    <string name="revanced_hide_contents_section_title">Приховати секцію Як створювався цей контент</string>
     <string name="revanced_hide_creator_store_shelf_summary_off">Полицю магазину автора під відео показується.</string>
     <string name="revanced_hide_creator_store_shelf_summary_on">Полицю магазину автора під відео приховано.</string>
     <string name="revanced_hide_creator_store_shelf_title">Приховати полицю магазину автора</string>
@@ -739,6 +734,15 @@
     <string name="revanced_hide_expandable_shelf_summary_off">Висувні полиці показується.</string>
     <string name="revanced_hide_expandable_shelf_summary_on">Висувні полиці приховано.</string>
     <string name="revanced_hide_expandable_shelf_title">Приховати висувні полиці</string>
+    <string name="revanced_hide_explore_podcast_section_summary_off">Секцію Послухайте подкаст показується.</string>
+    <string name="revanced_hide_explore_podcast_section_summary_on">Секцію Послухайте подкаст приховано.</string>
+    <string name="revanced_hide_explore_podcast_section_title">Приховати секцію Послухайте подкаст</string>
+    <string name="revanced_hide_featured_links_section_summary_off">Секцію Рекомендовані посилання показується.</string>
+    <string name="revanced_hide_featured_links_section_summary_on">Секцію Рекомендовані посилання приховано.</string>
+    <string name="revanced_hide_featured_links_section_title">Приховати секцію Рекомендовані посилання</string>
+    <string name="revanced_hide_featured_videos_section_summary_off">Секцію Рекомендовані відео показується.</string>
+    <string name="revanced_hide_featured_videos_section_summary_on">Секцію Рекомендовані відео приховано.</string>
+    <string name="revanced_hide_featured_videos_section_title">Приховати секцію Рекомендовані відео</string>
     <string name="revanced_hide_feed_captions_button_off">Кнопку субтитрів показується.</string>
     <string name="revanced_hide_feed_captions_button_on">Кнопку субтитрів приховано.</string>
     <string name="revanced_hide_feed_captions_button_title">Приховати кнопку Субтитри</string>
@@ -774,24 +778,36 @@
     <string name="revanced_hide_handle_summary_off">Ідентифікатор показується.</string>
     <string name="revanced_hide_handle_summary_on">Ідентифікатор приховано.</string>
     <string name="revanced_hide_handle_title">Приховати ідентифікатор</string>
+    <string name="revanced_hide_how_this_was_made_section_summary_off">Секцію Як створювався цей контент показується.</string>
+    <string name="revanced_hide_how_this_was_made_section_summary_on">Секцію Як створювався цей контент приховано.</string>
+    <string name="revanced_hide_how_this_was_made_section_title">Приховати секцію Як створювався цей контент</string>
     <string name="revanced_hide_hype_button_summary_off">Кнопку Розголос показується.</string>
     <string name="revanced_hide_hype_button_summary_on">Кнопку Розголос приховано.</string>
     <string name="revanced_hide_hype_button_title">Приховати кнопку Розголос</string>
+    <string name="revanced_hide_hype_points_section_summary_off">Секцію з мітками Розголос показується.</string>
+    <string name="revanced_hide_hype_points_section_summary_on">Секцію з мітками Розголос приховано.</string>
+    <string name="revanced_hide_hype_points_section_title">Приховати секцію з мітками Розголос</string>
+    <string name="revanced_hide_hype_points_summary_off">Очки голосів показуються</string>
+    <string name="revanced_hide_hype_points_summary_on">Очки голосів приховано</string>
+    <string name="revanced_hide_hype_points_title">Приховати очки голосів</string>
     <string name="revanced_hide_image_search_button_summary_off">Кнопку пошуку за зображенням показується.</string>
     <string name="revanced_hide_image_search_button_summary_on">Кнопку пошуку за зображенням приховано.</string>
     <string name="revanced_hide_image_search_button_title">Приховати кнопку пошуку за зображенням</string>
     <string name="revanced_hide_image_shelf_summary_off">Полицю зображень показується.</string>
     <string name="revanced_hide_image_shelf_summary_on">Полицю зображень приховано.</string>
     <string name="revanced_hide_image_shelf_title">Приховати полицю зображень</string>
-    <string name="revanced_hide_info_cards_section_summary_off">Секції інформаційних карток показується.</string>
-    <string name="revanced_hide_info_cards_section_summary_on">Секції інформаційних карток приховано.</string>
-    <string name="revanced_hide_info_cards_section_title">Приховати секції інформаційних карток</string>
+    <string name="revanced_hide_info_cards_section_summary_off">Секцію Інформаційні картки показується.</string>
+    <string name="revanced_hide_info_cards_section_summary_on">Секцію Інформаційні картки приховано.</string>
+    <string name="revanced_hide_info_cards_section_title">Приховати секцію Інформаційні картки</string>
     <string name="revanced_hide_info_cards_summary_off">Інформаційні картки показується.</string>
     <string name="revanced_hide_info_cards_summary_on">Інформаційні картки приховано.</string>
     <string name="revanced_hide_info_cards_title">Приховати інформаційні картки</string>
     <string name="revanced_hide_info_panel_summary_off">Інформаційні панелі показується.</string>
     <string name="revanced_hide_info_panel_summary_on">Інформаційні панелі приховано.</string>
     <string name="revanced_hide_info_panel_title">Приховати інформаційні панелі</string>
+    <string name="revanced_hide_join_button_in_channel_page_summary_off">Кнопку Спонсорувати показується.</string>
+    <string name="revanced_hide_join_button_in_channel_page_summary_on">Кнопку Спонсорувати приховано.</string>
+    <string name="revanced_hide_join_button_in_channel_page_title">Приховати кнопку Спонсорувати</string>
     <string name="revanced_hide_join_button_summary_off">Кнопку Спонсорувати показується.</string>
     <string name="revanced_hide_join_button_summary_on">Кнопку Спонсорувати приховано.</string>
     <string name="revanced_hide_join_button_title">Приховати кнопку Спонсорувати</string>
@@ -993,9 +1009,6 @@
     <string name="revanced_hide_playlist_button_summary_off">Кнопка Зберегти до списку відтворення показується.</string>
     <string name="revanced_hide_playlist_button_summary_on">Кнопку Зберегти в списку відтворення приховано.</string>
     <string name="revanced_hide_playlist_button_title">Приховати кнопку Зберегти в списку відтворення</string>
-    <string name="revanced_hide_podcast_section_summary_off">Секції подкастів показується.</string>
-    <string name="revanced_hide_podcast_section_summary_on">Секції подкастів приховано.</string>
-    <string name="revanced_hide_podcast_section_title">Приховати секції подкастів</string>
     <string name="revanced_hide_preview_comment_off">Закріплений коментар показується</string>
     <string name="revanced_hide_preview_comment_on">Закріплений коментар приховано</string>
     <string name="revanced_hide_preview_comment_title">Приховати Закріплений коментар</string>
@@ -1161,6 +1174,9 @@
     <string name="revanced_hide_shopping_links_summary_off">Посилання покупки в описі відео показується.</string>
     <string name="revanced_hide_shopping_links_summary_on">Посилання покупки в описі відео приховано.</string>
     <string name="revanced_hide_shopping_links_title">Приховати посилання покупки</string>
+    <string name="revanced_hide_shorts_auto_dubbed_label_summary_off">Автодубльовану мітку показується.</string>
+    <string name="revanced_hide_shorts_auto_dubbed_label_summary_on">Автодубльовану мітку приховано.</string>
+    <string name="revanced_hide_shorts_auto_dubbed_label_title">Приховати Автодубльовану мітку</string>
     <string name="revanced_hide_shorts_buy_super_thanks_button_summary_off">Кнопку Купити Суперподяку показується.</string>
     <string name="revanced_hide_shorts_buy_super_thanks_button_summary_on">Кнопку Купити Суперподяку приховано.</string>
     <string name="revanced_hide_shorts_buy_super_thanks_button_title">Приховати кнопку Купити Суперподяку</string>
@@ -1200,6 +1216,9 @@
     <string name="revanced_hide_shorts_live_header_summary_off">Заголовок Чату показується.</string>
     <string name="revanced_hide_shorts_live_header_summary_on">Заголовок Чату приховано.\n\nКнопку назад у заголовку не приховуватиметься.</string>
     <string name="revanced_hide_shorts_live_header_title">Приховати заголовок Чату</string>
+    <string name="revanced_hide_shorts_live_preview_summary_off">Попередній перегляд наживо показується.</string>
+    <string name="revanced_hide_shorts_live_preview_summary_on">Попередній перегляд наживо приховано.\n\nНавіть якщо це увімкнене, прямі трансляції Shorts не повністю вилучаються з послідовності Shorts.</string>
+    <string name="revanced_hide_shorts_live_preview_title">Приховати попередній перегляд наживо</string>
     <string name="revanced_hide_shorts_location_button_summary_off">Кнопку місцезнаходження показується.</string>
     <string name="revanced_hide_shorts_location_button_summary_on">Кнопку місцезнаходження приховано.</string>
     <string name="revanced_hide_shorts_location_button_title">Приховати кнопку місцезнаходження</string>
@@ -1209,9 +1228,6 @@
     <string name="revanced_hide_shorts_new_posts_button_summary_off">Кнопка \"Нові дописи\" показується</string>
     <string name="revanced_hide_shorts_new_posts_button_summary_on">Кнопку \"Нові дописи\" приховано</string>
     <string name="revanced_hide_shorts_new_posts_button_title">Приховати \"Нові дописи\"</string>
-    <string name="revanced_hide_shorts_paid_promotion_label_summary_off">Мітку Містить пряму рекламу показується.</string>
-    <string name="revanced_hide_shorts_paid_promotion_label_summary_on">Мітку Містить пряму рекламу приховано.</string>
-    <string name="revanced_hide_shorts_paid_promotion_label_title">Приховати мітку Містить пряму рекламу</string>
     <string name="revanced_hide_shorts_paused_header_summary_off">Заголовок при призупиненні показується.</string>
     <string name="revanced_hide_shorts_paused_header_summary_on">Заголовок при призупиненні приховано.</string>
     <string name="revanced_hide_shorts_paused_header_title">Приховати заголовок при призупиненні</string>
@@ -1221,9 +1237,9 @@
     <string name="revanced_hide_shorts_play_pause_button_background_summary_off">Фон кнопки Відтворити-Призупинити показується.</string>
     <string name="revanced_hide_shorts_play_pause_button_background_summary_on">Фон кнопки Відтворити-Призупинити приховано.</string>
     <string name="revanced_hide_shorts_play_pause_button_background_title">Приховати фон кнопки Відтворити - Призупинити</string>
-    <string name="revanced_hide_shorts_preview_comment_summary_off">Прев\'ю коментар в плеєрі показується</string>
-    <string name="revanced_hide_shorts_preview_comment_summary_on">Прев\'ю коментар в плеєрі приховано</string>
-    <string name="revanced_hide_shorts_preview_comment_title">Приховати прев\'ю коментар</string>
+    <string name="revanced_hide_shorts_preview_comment_summary_off">Закріплений коментар показується.</string>
+    <string name="revanced_hide_shorts_preview_comment_summary_on">Закріплений коментар приховано.</string>
+    <string name="revanced_hide_shorts_preview_comment_title">Приховати Закріплений коментар</string>
     <string name="revanced_hide_shorts_remix_button_summary_off">Кнопку Ремікс показується.</string>
     <string name="revanced_hide_shorts_remix_button_summary_on">Кнопку Ремікс приховано.</string>
     <string name="revanced_hide_shorts_remix_button_title">Приховати кнопку Ремікс</string>
@@ -1314,6 +1330,15 @@
     <string name="revanced_hide_stop_ads_button_summary_off">Кнопку Зупинити показ оголошень показується.</string>
     <string name="revanced_hide_stop_ads_button_summary_on">Кнопку Зупинити показ оголошень приховано.</string>
     <string name="revanced_hide_stop_ads_button_title">Приховати Зупинити показ оголошень</string>
+    <string name="revanced_hide_store_button_summary_off">Кнопку Магазин показується.</string>
+    <string name="revanced_hide_store_button_summary_on">Кнопку Магазин приховано.</string>
+    <string name="revanced_hide_store_button_title">Приховати кнопку Магазин</string>
+    <string name="revanced_hide_subscribe_button_in_channel_page_summary_off">Кнопку Підписатися показується.</string>
+    <string name="revanced_hide_subscribe_button_in_channel_page_summary_on">Кнопку Підписатися приховано.</string>
+    <string name="revanced_hide_subscribe_button_in_channel_page_title">Приховати кнопку Підписатися</string>
+    <string name="revanced_hide_subscribe_button_summary_off">Кнопку Підписатися у секції Автор показується.</string>
+    <string name="revanced_hide_subscribe_button_summary_on">Кнопку Підписатися у секції Автор приховано.</string>
+    <string name="revanced_hide_subscribe_button_title">Приховати кнопку Підписатися</string>
     <string name="revanced_hide_subscribed_channels_bar_summary_off">Панель каналів із підпискою показується.</string>
     <string name="revanced_hide_subscribed_channels_bar_summary_on">Панель каналів із підпискою приховано.</string>
     <string name="revanced_hide_subscribed_channels_bar_title">Приховати панель каналів із підпискою</string>
@@ -1344,6 +1369,11 @@
     <string name="revanced_hide_toolbar_notification_button_summary_off">Кнопку сповіщень показується.</string>
     <string name="revanced_hide_toolbar_notification_button_summary_on">Кнопку сповіщень приховано.</string>
     <string name="revanced_hide_toolbar_notification_button_title">Приховати кнопку сповіщень</string>
+    <string name="revanced_hide_toolbar_search_button_summary_off">Кнопку Пошук показується.</string>
+    <string name="revanced_hide_toolbar_search_button_summary_on">"Кнопку Пошук приховано.
+
+Це налаштування може не працювати, якщо увімкнено широку панель пошуку."</string>
+    <string name="revanced_hide_toolbar_search_button_title">Приховати кнопку Пошук</string>
     <string name="revanced_hide_transcript_section_summary_off">Секції Текст відео показується.</string>
     <string name="revanced_hide_transcript_section_summary_on">Секції Текст відео приховано.</string>
     <string name="revanced_hide_transcript_section_title">Приховати секції Текст відео</string>
@@ -1380,15 +1410,9 @@
     <string name="revanced_hide_view_products_summary_off">Банер перегляду товарів показується.</string>
     <string name="revanced_hide_view_products_summary_on">Банер перегляду товарів приховано.</string>
     <string name="revanced_hide_view_products_title">Приховати банер перегляду товарів</string>
-    <string name="revanced_hide_visit_community_button_summary_off">Кнопку Відвідати спільноту показується.</string>
-    <string name="revanced_hide_visit_community_button_summary_on">Кнопку Відвідати спільноту приховано.</string>
-    <string name="revanced_hide_visit_community_button_title">Приховати кнопку Відвідати спільноту</string>
-    <string name="revanced_hide_visit_store_button_summary_off">Кнопку Відвідати магазин показується.</string>
-    <string name="revanced_hide_visit_store_button_summary_on">Кнопку Відвідати магазин приховано.</string>
-    <string name="revanced_hide_visit_store_button_title">Приховати кнопку Відвідати магазин</string>
-    <string name="revanced_hide_visual_spacers_summary_off">Видимі пропуски показується.</string>
-    <string name="revanced_hide_visual_spacers_summary_on">Видимі пропуски приховано.</string>
-    <string name="revanced_hide_visual_spacers_title">Приховати видимі пропуски</string>
+    <string name="revanced_hide_visual_spacer_summary_off">Видимий пропуск показується.</string>
+    <string name="revanced_hide_visual_spacer_summary_on">Видимий пропуск приховано.</string>
+    <string name="revanced_hide_visual_spacer_title">Приховати видимий пропуск</string>
     <string name="revanced_hide_voice_search_button_summary_off">Кнопку голосового пошуку показується.</string>
     <string name="revanced_hide_voice_search_button_summary_on">Кнопку голосового пошуку приховано.</string>
     <string name="revanced_hide_voice_search_button_title">Приховати кнопку голосового пошуку</string>
@@ -1702,10 +1726,8 @@
     <string name="revanced_preference_category_image_region_restrictions">Регіональні обмеження зображень</string>
     <string name="revanced_preference_category_import_export_as_file">Імпорт / Експорт як файл</string>
     <string name="revanced_preference_category_import_export_as_text">Імпорт / Експорт як текст</string>
-    <string name="revanced_preference_category_ios">iOS</string>
     <string name="revanced_preference_category_js">JavaScript</string>
     <string name="revanced_preference_category_keyword_filter">Фільтр ключових слів</string>
-    <string name="revanced_preference_category_no_auth">Без авторизації</string>
     <string name="revanced_preference_category_others">Інше</string>
     <string name="revanced_preference_category_overlay_buttons">Накладання кнопок</string>
     <string name="revanced_preference_category_patch_information">Інформація про патчі</string>
@@ -1890,6 +1912,13 @@
     <string name="revanced_replace_channel_handle_summary_off">Використовується ідентифікатор каналу.</string>
     <string name="revanced_replace_channel_handle_summary_on">Використовується назву каналу.</string>
     <string name="revanced_replace_channel_handle_title">Замінити ідентифікатор каналу</string>
+    <string name="revanced_replace_navigation_button_summary">Заміна кнопки навігації кнопкою Пошук.</string>
+    <string name="revanced_replace_navigation_button_target_entry_home">Головна</string>
+    <string name="revanced_replace_navigation_button_target_entry_notifications">Сповіщення</string>
+    <string name="revanced_replace_navigation_button_target_entry_shorts">YouTube Shorts</string>
+    <string name="revanced_replace_navigation_button_target_entry_subscriptions">Підписки</string>
+    <string name="revanced_replace_navigation_button_target_title">Замінити кнопку навігації</string>
+    <string name="revanced_replace_navigation_button_title">Замінити кнопку навігації</string>
     <string name="revanced_replace_time_stamp_action_summary_off">Натисніть, щоб показувався залишок часу.</string>
     <string name="revanced_replace_time_stamp_action_summary_on">Натисніть, щоб відкрити висувне меню швидкості відтворення або якості відео.</string>
     <string name="revanced_replace_time_stamp_action_title">Замінити дію мітки часу</string>
@@ -2096,6 +2125,7 @@
     <string name="revanced_sb_settings_import_successful">Налаштування успішно імпортовано</string>
     <string name="revanced_sb_settings_revanced_export_user_id_warning">Ваші налаштування містять особистий ID користувача Спонсорблок.\n\nВаш ID користувача це як пароль і його не можна поширювати.\n</string>
     <string name="revanced_sb_settings_revanced_export_user_id_warning_dismiss">Не показувати знову</string>
+    <string name="revanced_sb_share_copy_settings_success">Налаштування скопійовано до буфера обміну.</string>
     <string name="revanced_sb_skip_automatically">Пропустити автоматично</string>
     <string name="revanced_sb_skip_automatically_once">Пропустити автоматично раз</string>
     <string name="revanced_sb_skip_button_compact">Пропустити</string>
@@ -2184,13 +2214,7 @@
     <string name="revanced_sb_vote_no_segments">Немає сегментів для голосування</string>
     <string name="revanced_sb_vote_segment_time_to_from">%1$s до %2$s</string>
     <string name="revanced_sb_vote_upvote">Проголосувати «за»</string>
-    <string name="revanced_search_clear_confirm_message">Дійсно бажаєте очистити всю історію пошуку?</string>
-    <string name="revanced_search_clear_confirm_title">Очистити історію пошуку</string>
-    <string name="revanced_search_delete_confirm_message">Дійсно бажаєте видалити \"%1$s\" з історії пошуку?</string>
-    <string name="revanced_search_delete_confirm_title">Видалити запис пошуку</string>
     <string name="revanced_search_settings_category_title">Налаштування пошуку</string>
-    <string name="revanced_search_settings_no_results_summary">Спробуйте інший запит для пошуку.</string>
-    <string name="revanced_search_settings_no_results_title">Не знайдено результатів для \"%1$s\"</string>
     <string name="revanced_search_title">Шукати</string>
     <string name="revanced_set_transcript_cookies_all_summary_off">Куки встановлено лише для запитів автоперекладених субтитрів.</string>
     <string name="revanced_set_transcript_cookies_all_summary_on">Куки встановлено для всіх запитів API транскрипції.</string>
@@ -2337,6 +2361,7 @@
     <string name="revanced_spoof_app_version_target_entry_19_28_42">19.28.42 - Відновлення старого заголовка списку відтворення</string>
     <string name="revanced_spoof_app_version_target_entry_19_33_37">19.33.37 - Відновлення старої висувної панелі швидкості відтворення</string>
     <string name="revanced_spoof_app_version_target_entry_20_05_46">20.05.46 - Відновлення функції Транскрипція</string>
+    <string name="revanced_spoof_app_version_target_entry_20_13_41">20.13.41 - Відновлення не згорнутої панелі дій відео</string>
     <string name="revanced_spoof_app_version_target_entry_title">Підробити цільову версію програми</string>
     <string name="revanced_spoof_app_version_target_invalid_toast">Недійсне підроблення версії програми: %s.</string>
     <string name="revanced_spoof_app_version_target_summary">Введіть цільову версію підробки програми</string>
@@ -2353,49 +2378,20 @@
 • Високі якості можуть розблокуватися на деяких відео, які потребують великих розмірів пристрою, але не на всіх відео.
 • Це налаштування недоступне якщо увімкнене 'Підробити дані трансляції'."</string>
     <string name="revanced_spoof_device_dimensions_title">Підробити розміри пристрою</string>
-    <string name="revanced_spoof_streaming_data_audio_track_button_summary_off">Кнопку звукової доріжки не показується.</string>
-    <string name="revanced_spoof_streaming_data_audio_track_button_summary_on">"Кнопку звукової доріжки показується, якщо клієнтом для отримання даних трансляції є 'Android VR', 'Web мобільний', чи 'visionOS'."</string>
-    <string name="revanced_spoof_streaming_data_audio_track_button_title">Показувати кнопку звукової доріжки</string>
-    <string name="revanced_spoof_streaming_data_audio_track_button_user_dialog_message">"Необхідні умови:
-• Клієнтом, який використовується для отримання даних трансляції, є 'Android VR', 'Web мобільний', чи 'visionOS'.
-• Відтворюється відео з кількома звуковими доріжками.
-
-Відомі проблеми:
-• Якщо змінено мову програми в налаштуваннях YouTube і не перезапущено програму, мова, що використовується в діалоговому вікні звукової доріжки, може не змінитися.
-• Іноді в діалоговому вікні звукової доріжки вибирається хибна мова.
-• Деякі звукові доріжки, на кшталт 'Англійська дескриптивна', не підтримуються.
-
-Ця функція на стадії розробки, тому вона може зламатися у будь-який момент через серверні зміни."</string>
     <string name="revanced_spoof_streaming_data_client_entry_android_creator">"Android Studio
 <small>(Потрібна авторизація)</small>"</string>
+    <string name="revanced_spoof_streaming_data_client_entry_android_no_sdk">"Android
+<small>(Без SDK)</small>"</string>
     <string name="revanced_spoof_streaming_data_client_entry_android_vr">"Android VR
 <small>(Без авторизації)</small>"</string>
-    <string name="revanced_spoof_streaming_data_client_entry_android_vr_auth">"Android VR
-<small>(Авторизація, Необхідна дія)</small>"</string>
-    <string name="revanced_spoof_streaming_data_client_entry_ios_deprecated">"iOS
-<small>(Застаріла)</small>"</string>
-    <string name="revanced_spoof_streaming_data_client_entry_ipados">"iPadOS
-<small>(Застарілий, Без авторизації)</small>"</string>
-    <string name="revanced_spoof_streaming_data_client_entry_mweb">"Web мобільний
-<small>(ще в розробці, Без авторизації)</small>"</string>
     <string name="revanced_spoof_streaming_data_client_entry_tv">TV</string>
-    <string name="revanced_spoof_streaming_data_client_entry_tv_simply_no_potoken">"Простий TV
-<small>(Без PoToken)</small>"</string>
+    <string name="revanced_spoof_streaming_data_client_entry_tv_legacy">"TV
+<small>(Застарілий)</small>"</string>
     <string name="revanced_spoof_streaming_data_client_entry_visionos">"visionOS
-<small>(Невипущений, Без авторизації)</small>"</string>
+<small>(Невипущений)</small>"</string>
     <string name="revanced_spoof_streaming_data_default_client_title">Основний клієнт</string>
     <string name="revanced_spoof_streaming_data_failed_forbidden">Не вдалося отримати трансляції клієнта.</string>
     <string name="revanced_spoof_streaming_data_failed_forbidden_suggestion">Спробуйте змінити основний клієнт на TV.</string>
-    <string name="revanced_spoof_streaming_data_ios_force_avc_summary_off">Відеокодек визначається автоматично.</string>
-    <string name="revanced_spoof_streaming_data_ios_force_avc_summary_on">Примусово увімкнено відеокодек AVC (H.264).</string>
-    <string name="revanced_spoof_streaming_data_ios_force_avc_title">Примусово AVC (H.264) iOS</string>
-    <string name="revanced_spoof_streaming_data_ios_force_avc_user_dialog_message">"Увімкнення може зменшити споживання акумулятора та виправити затинання відтворення.
-
-AVC має максимальну роздільну здатність 1080p, аудіокодек Opus недоступний, а відтворення відео використовуватиме більше інтернет-даних, ніж кодек VP9 чи AV1."</string>
-    <string name="revanced_spoof_streaming_data_message">Якщо у вас виникли проблеми з відтворенням, увімкніть параметр \"Заміна потокових даних\" у &lt;i&gt;&lt;u&gt;Налаштування &gt; %s &gt; Різне &gt; Заміна потокових даних&lt;/u&gt;&lt;/i&gt;.</string>
-    <string name="revanced_spoof_streaming_data_no_auth_language_not_available">Щоб вибрати конкретну мову трансляції звуку, вимкніть \'Вимкнути примусові автоматичні звукові доріжки\'.</string>
-    <string name="revanced_spoof_streaming_data_no_auth_language_not_available_by_client">Вибір основної мови трансляції звуку недоступний з %s.</string>
-    <string name="revanced_spoof_streaming_data_no_auth_language_title">Основна мова трансляції звуку</string>
     <string name="revanced_spoof_streaming_data_prioritize_video_quality_summary_off">Кодеки відео пріоритетні.</string>
     <string name="revanced_spoof_streaming_data_prioritize_video_quality_summary_on">Якість відео пріоритетна.</string>
     <string name="revanced_spoof_streaming_data_prioritize_video_quality_title">Пріоритетна якість відео</string>
@@ -2441,17 +2437,18 @@ AVC має максимальну роздільну здатність 1080p, �
 • Стабілізація гучності недоступна.
 • Відео для дітей можуть не відтворюватися коли вийшли з облікового запису або в анонімному режимі."</string>
     <string name="revanced_spoof_streaming_data_side_effects_android_creator">"• Меню звукової доріжки відсутнє.
-• Вимкнути примусові автоматичні звукові доріжки недоступне.
+• Вимкнення примусових авто звукових доріжок може бути недоступне.
 • Стабілізація гучності недоступна.
 • Відео для дітей можуть не відтворюватися коли вийшли з облікового запису або в анонімному режимі.
 • 1080p+, AV1 та HDR не підтримуються."</string>
+    <string name="revanced_spoof_streaming_data_side_effects_android_no_sdk">• Відео може зупинитися на 1:00 або бути недоступним у деяких регіонах.</string>
     <string name="revanced_spoof_streaming_data_side_effects_android_unplugged">"• Меню звукової доріжки відсутнє.
 • Стабілізація гучності недоступна."</string>
     <string name="revanced_spoof_streaming_data_side_effects_android_vr">"• Меню звукової доріжки відсутнє.
 • Стабілізація гучності недоступна.
 • Відео для дітей можуть не відтворюватися коли вийшли з облікового запису або в анонімному режимі."</string>
     <string name="revanced_spoof_streaming_data_side_effects_android_vr_auth">"• Меню звукової доріжки відсутнє.
-• Вимкнення примусових авто звукових доріжок недоступне.
+• Вимкнення примусових авто звукових доріжок може бути недоступне.
 • Стабілізація гучності недоступна.
 • Відео для дітей можуть не відтворюватися коли вийшли з облікового запису або в анонімному режимі."</string>
     <string name="revanced_spoof_streaming_data_side_effects_ios">• Можуть бути проблеми з відтворенням (Потрібен PoToken).</string>
@@ -2529,13 +2526,6 @@ uBlock Origin знайшов обхідний шлях для вирішення
 (Необхідні умови: 'Показувати кнопку перезавантаження відео' і 'Завжди показувати кнопку перезавантаження відео' увімкнені)
 
 Серед клієнтів JavaScript рекомендується TV."</string>
-    <string name="revanced_spoof_streaming_data_use_latest_js_summary_off">"JavaScript для деобфускації не підтримується в актуальному стані.
-
-• Використовується JavaScript, який успішно виконує деобфускацію, але він все одно дещо залежний від сервера."</string>
-    <string name="revanced_spoof_streaming_data_use_latest_js_summary_on">"JavaScript для деобфускації підтримується в актуальному стані.
-
-• Це дуже залежить від сервера, і успіх або невдача деобфускації залежить від JavaScript, який наразі використовується на сервері."</string>
-    <string name="revanced_spoof_streaming_data_use_latest_js_title">Використовувати останній JavaScript</string>
     <string name="revanced_spoof_streaming_data_use_latest_player_js_summary_off">"JavaScript відтворювача для деобфускації не підтримується в актуальному стані.
 
 • Використовується JavaScript відтворювача, який успішно виконує деобфускацію, але він все одно дещо залежний від сервера."</string>
@@ -2553,49 +2543,9 @@ uBlock Origin знайшов обхідний шлях для вирішення
 • JavaScript відтворювача для деобфускації підтримується в актуальному стані.
 • Запуск відео може зайняти від 5 до 15 секунд."</string>
     <string name="revanced_spoof_streaming_data_use_yt_dlp_ejs_title">Використовувати ejs yt-dlp (Ще в розробці)</string>
-    <string name="revanced_spoof_streaming_data_use_yt_dlp_ejs_user_dialog_message">"У зв'язку з новими заходами YouTube більше неможливо розшифрувати посилання трансляції загальними методами в останніх JavaScript відтворювача.
-
-Використовується зовнішній JavaScript для yt-dlp (yt-dlp-ejs) для розшифрування посилань трансляції в останніх JavaScript відтворювача.
-
-Наразі це перебуває на стадії розробки і використовуватиме більше апаратних ресурсів."</string>
     <string name="revanced_spoof_streaming_data_user_dialog_message">Вимикання цього налаштування може призвести до проблем відтворення відео.</string>
-    <string name="revanced_spoof_streaming_data_vr_activation_code_dialog_message">"Код активації:
-%s
-
-1. Натисніть 'Відкрити сайт', щоб перейти до 'https://yt.be/activate'.
-2. Введіть код активації.
-3. Увійдіть, коли з'явиться запит. Якщо у вас кілька облікових записів Google, виберіть обліковий запис, який використовуєте для YouTube. Якщо вже увійшли, перейдіть до наступного кроку.
-4. Після входу поверніться до RVX і знову натисніть 'Про авторизацію Android VR'.
-5. Натисніть 'Отримати токен авторизації', щоб отримати токен авторизації."</string>
-    <string name="revanced_spoof_streaming_data_vr_activation_code_dialog_open_website_text">Відкрити сайт</string>
-    <string name="revanced_spoof_streaming_data_vr_activation_code_dialog_title">Код активації</string>
-    <string name="revanced_spoof_streaming_data_vr_activation_code_toast_copy">Код активації скопійовано в буфер обміну: %s.</string>
     <string name="revanced_spoof_streaming_data_vr_auth_token_about_summary">Натисніть, щоб побачити, як отримати токен автентифікації.</string>
     <string name="revanced_spoof_streaming_data_vr_auth_token_about_title">Про авторизацію Android VR</string>
-    <string name="revanced_spoof_streaming_data_vr_auth_token_dialog_get_activation_code_text">Отримати код активації</string>
-    <string name="revanced_spoof_streaming_data_vr_auth_token_dialog_get_authorization_token_text">Отримати токен авторизації</string>
-    <string name="revanced_spoof_streaming_data_vr_auth_token_dialog_message">"Щоб отримати токен авторизації дляAndroid VR, необхідно увійти в YouTube VR за допомогою коду активації:
-
-1. Натисніть 'Отримати код активації', щоб згенерувати код активації.
-2. Натисніть 'Відкрити сайт', щоб перейти до 'https://yt.be/activate'.
-3. Введіть код активації.
-4. Увійдіть, коли з'явиться запит. Якщо у вас кілька облікових записів Google, виберіть обліковий запис, який використовуєте для YouTube. Якщо вже увійшли, перейдіть до наступного кроку.
-5. Після входу поверніться до RVX і знову натисніть 'Про авторизацію Android VR'.
-6. Натисніть 'Отримати токен авторизації', щоб отримати токен авторизації.
-
-※ Натисніть 'Скинути', щоб вилучити токен автентифікації або код активації."</string>
-    <string name="revanced_spoof_streaming_data_vr_auth_token_dialog_reset_text">Скинути</string>
-    <string name="revanced_spoof_streaming_data_vr_auth_token_dialog_title">Отримати токен авторизації</string>
-    <string name="revanced_spoof_streaming_data_vr_auth_token_toast_reset">Токен автентифікації та код активації скинуто.</string>
-    <string name="revanced_spoof_streaming_data_vr_auth_token_toast_success">Токен автентифікації збережено.</string>
-    <string name="revanced_spoof_streaming_data_vr_enable_av1_summary_off">Відеокодек AVC (H.264) або VP9.</string>
-    <string name="revanced_spoof_streaming_data_vr_enable_av1_summary_on">"Відеокодек AVC (H.264), VP9 або AV1.
-
-Відтворення може затинатися або втрачати кадри."</string>
-    <string name="revanced_spoof_streaming_data_vr_enable_av1_title">Увімкнути AV1 VR</string>
-    <string name="revanced_spoof_streaming_data_vr_enable_av1_user_dialog_message">"Якщо увімкнути це налаштування, може використовуватися програмне декодування AV1.
-
-Відтворення може затинатися або втрачати кадри."</string>
     <string name="revanced_swipe_brightness_distance_summary">Кількість пікселів для проведення, щоб змінити яскравість. Чим менше значення, тим яскравість змінюється швидше, чим більше, тим повільніше (1-1000).</string>
     <string name="revanced_swipe_brightness_distance_title">Відстань для яскравості</string>
     <string name="revanced_swipe_brightness_summary_off">Зміну яскравості жестом в повноекранному режимі вимкнено</string>
@@ -2679,15 +2629,9 @@ uBlock Origin знайшов обхідний шлях для вирішення
 • Вимкнувши це налаштування, вантажиться більше реклами з боку сервера.
 • Ви повинні вимкнути це налаштування, щоб зробити відеорекламу видимою."</string>
     <string name="revanced_switch_create_with_notifications_button_summary_off">Кнопку Створити не міняється з кнопкою Сповіщення.</string>
-    <string name="revanced_switch_create_with_notifications_button_summary_on">"Кнопку Створити міняється з кнопкою Сповіщення.
-
-Примітка: Увімкнення також примусово приховує відеорекламу."</string>
+    <string name="revanced_switch_create_with_notifications_button_summary_on">Кнопку Створити міняється з кнопкою Сповіщення.</string>
     <string name="revanced_switch_create_with_notifications_button_title">Поміняти Створити зі Сповіщення</string>
-    <string name="revanced_switch_create_with_notifications_button_user_dialog_message">"Вимкнення може спричинити вантаження більше реклами з сервера.
-
-А також, рекламу більше не блокуватиметься в Shorts.
-
-Якщо це налаштування не діє, спробуйте перемкнути Анонімний режим."</string>
+    <string name="revanced_switch_create_with_notifications_button_user_dialog_message">Якщо це налаштування не набуває чинності, спробуйте перемкнути в Анонімний режим.</string>
     <string name="revanced_theme_default">Стандартна</string>
     <string name="revanced_third_party_youtube_music_dialog_title">RVX Music</string>
     <string name="revanced_third_party_youtube_music_not_installed_dialog_title">Зауваження</string>

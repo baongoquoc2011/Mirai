@@ -132,7 +132,7 @@ Keterbatasan: Tombol Kembali pada bilah alat mungkin tidak berfungsi."</string>
     <string name="revanced_debug_toast_on_error_summary_off">Pesan timbul tidak ditampilkan jika terjadi kesalahan</string>
     <string name="revanced_debug_toast_on_error_summary_on">Pesan timbul ditampilkan jika terjadi kesalahan</string>
     <string name="revanced_debug_toast_on_error_title">Tampilkan pesan timbul pada kesalahan ReVanced</string>
-    <string name="revanced_disable_auto_audio_tracks_summary_off">Trek audio otomatis yang dipaksakan diaktifkan.</string>
+    <string name="revanced_disable_auto_audio_tracks_summary_off">"Trek audio otomatis yang dipaksakan diaktifkan."</string>
     <string name="revanced_disable_auto_audio_tracks_summary_on">Trek audio otomatis yang dipaksakan dinonaktifkan.</string>
     <string name="revanced_disable_auto_audio_tracks_title">Nonaktifkan trek audio otomatis yang dipaksakan</string>
     <string name="revanced_disable_auto_captions_summary_off">Teks otomatis diaktifkan.</string>
@@ -185,7 +185,6 @@ Perubahan meliputi:
     <string name="revanced_exit_fullscreen_entry_3">Lanskap</string>
     <string name="revanced_exit_fullscreen_entry_4">Potret dan lanskap</string>
     <string name="revanced_exit_fullscreen_title">Keluar dari mode layar penuh di akhir video</string>
-    <string name="revanced_extended_settings_title">RVX</string>
     <string name="revanced_external_downloader_dialog_title">Pengunduh eksternal</string>
     <string name="revanced_external_downloader_empty_warning">Nama paket tidak boleh kosong</string>
     <string name="revanced_external_downloader_not_found_title">Aplikasi tidak terpasang.</string>
@@ -275,6 +274,9 @@ Toko"</string>
     <string name="revanced_hide_comments_thanks_button_summary_off">Tombol terima kasih ditampilkan</string>
     <string name="revanced_hide_comments_thanks_button_summary_on">Tombol terima kasih disembunyikan</string>
     <string name="revanced_hide_comments_thanks_button_title">Sembunyikan tombol Terima Kasih</string>
+    <string name="revanced_hide_community_button_summary_off">Tombol Komunitas ditampilkan</string>
+    <string name="revanced_hide_community_button_summary_on">Tombol Komunitas disembunyikan</string>
+    <string name="revanced_hide_community_button_title">Sembunyikan tombol Komunitas</string>
     <string name="revanced_hide_community_posts_channel_summary_off">Ditampilkan di saluran.</string>
     <string name="revanced_hide_community_posts_channel_summary_on">Disembunyikan di saluran.</string>
     <string name="revanced_hide_community_posts_channel_title">Sembunyikan di saluran</string>
@@ -302,6 +304,12 @@ Toko"</string>
     <string name="revanced_hide_expandable_shelf_summary_off">Rak yang dapat diperluas ditampilkan.</string>
     <string name="revanced_hide_expandable_shelf_summary_on">Rak yang dapat diperluas disembunyikan.</string>
     <string name="revanced_hide_expandable_shelf_title">Sembunyikan rak yang dapat diperluas</string>
+    <string name="revanced_hide_featured_links_section_summary_off">Bagian tautan unggulan ditampilkan</string>
+    <string name="revanced_hide_featured_links_section_summary_on">Bagian tautan unggulan disembunyikan</string>
+    <string name="revanced_hide_featured_links_section_title">Sembunyikan tautan unggulan</string>
+    <string name="revanced_hide_featured_videos_section_summary_off">Bagian video unggulan ditampilkan</string>
+    <string name="revanced_hide_featured_videos_section_summary_on">Bagian video unggulan disembunyikan</string>
+    <string name="revanced_hide_featured_videos_section_title">Sembunyikan video unggulan</string>
     <string name="revanced_hide_feed_captions_button_off">Tombol teks ditampilkan.</string>
     <string name="revanced_hide_feed_captions_button_on">Tombol teks disembunyikan.</string>
     <string name="revanced_hide_feed_captions_button_title">Sembunyikan tombol Teks</string>
@@ -331,9 +339,15 @@ Toko"</string>
     <string name="revanced_hide_get_premium_summary_off">Promosi YouTube Premium ditunjukkan.</string>
     <string name="revanced_hide_get_premium_summary_on">Promosi YouTube Premium disembunyikan.</string>
     <string name="revanced_hide_get_premium_title">Sembunyikan promosi YouTube Premium</string>
+    <string name="revanced_hide_how_this_was_made_section_summary_off">Bagian Cara konten ini dibuat ditampilkan</string>
+    <string name="revanced_hide_how_this_was_made_section_summary_on">Bagian Cara konten ini dibuat disembunyikan</string>
+    <string name="revanced_hide_how_this_was_made_section_title">Sembunyikan \'Cara konten ini dibuat\'</string>
     <string name="revanced_hide_hype_button_summary_off">Tombol Hype ditampilkan</string>
     <string name="revanced_hide_hype_button_summary_on">Tombol Hype disembunyikan</string>
     <string name="revanced_hide_hype_button_title">Sembunyikan Hype</string>
+    <string name="revanced_hide_hype_points_summary_off">Poin Hype ditampilkan</string>
+    <string name="revanced_hide_hype_points_summary_on">Poin Hype disembunyikan</string>
+    <string name="revanced_hide_hype_points_title">Sembunyikan Poin Hype</string>
     <string name="revanced_hide_image_shelf_summary_off">Rak gambar ditamoilkan.</string>
     <string name="revanced_hide_image_shelf_summary_on">Rak gambar disembunyikan.</string>
     <string name="revanced_hide_image_shelf_title">Sembunyikan rak gambar</string>
@@ -343,6 +357,9 @@ Toko"</string>
     <string name="revanced_hide_info_cards_summary_off">Kartu info ditampilkan</string>
     <string name="revanced_hide_info_cards_summary_on">Kartu info disembunyikan</string>
     <string name="revanced_hide_info_cards_title">Sembunyikan kartu info</string>
+    <string name="revanced_hide_join_button_summary_off">Tombol Gabung ditampilkan</string>
+    <string name="revanced_hide_join_button_summary_on">Tombol Gabung disembunyikan</string>
+    <string name="revanced_hide_join_button_title">Sembunyikan tombol Gabung</string>
     <string name="revanced_hide_key_concepts_section_summary_off">Bagian Konsep utama ditampilkan</string>
     <string name="revanced_hide_key_concepts_section_summary_on">Bagian Konsep utama disembunyikan</string>
     <string name="revanced_hide_key_concepts_section_title">Sembunyikan \'Konsep utama\'</string>
@@ -420,9 +437,6 @@ Kata dengan huruf besar di tengah harus dimasukkan dengan huruf kecil (misalnya:
     <string name="revanced_hide_player_control_buttons_background_summary_off">Latar belakang kontrol pemutar ditampilkan</string>
     <string name="revanced_hide_player_control_buttons_background_summary_on">Latar belakang kontrol pemutar disembunyikan</string>
     <string name="revanced_hide_player_control_buttons_background_title">Sembunyikan latar belakang kontrol pemutar</string>
-    <string name="revanced_hide_podcast_section_summary_off">Bagian Jelajahi podcast ditampilkan</string>
-    <string name="revanced_hide_podcast_section_summary_on">Bagian Jelajahi podcast disembunyikan</string>
-    <string name="revanced_hide_podcast_section_title">Sembunyikan \'Jelajahi podcast\'</string>
     <string name="revanced_hide_promote_button_summary_off">Tombol Promosi ditampilkan</string>
     <string name="revanced_hide_promote_button_summary_on">Tombol Promosi disembunyikan</string>
     <string name="revanced_hide_promote_button_title">Sembunyikan Promosi</string>
@@ -465,6 +479,9 @@ Jika tata letak layar pemutar berubah karena perubahan di sisi server, tata leta
     <string name="revanced_hide_shopping_links_summary_off">Tautan belanja dalam deskripsi video ditampilkan.</string>
     <string name="revanced_hide_shopping_links_summary_on">Tautan belanja di deskripsi video disembunyikan.</string>
     <string name="revanced_hide_shopping_links_title">Sembunyikan tautan belanja</string>
+    <string name="revanced_hide_shorts_auto_dubbed_label_summary_off">Label sulih suara otomatis ditampilkan</string>
+    <string name="revanced_hide_shorts_auto_dubbed_label_summary_on">Label sulih suara otomatis disembunyikan</string>
+    <string name="revanced_hide_shorts_auto_dubbed_label_title">Sembunyikan label \'Dubbing Otomatis\'</string>
     <string name="revanced_hide_shorts_channel_bar_summary_off">Bilah saluran ditampilkan</string>
     <string name="revanced_hide_shorts_channel_bar_summary_on">Bilah saluran disembunyikan</string>
     <string name="revanced_hide_shorts_channel_bar_title">Sembunyikan bilah saluran</string>
@@ -476,7 +493,7 @@ Jika tata letak layar pemutar berubah karena perubahan di sisi server, tata leta
     <string name="revanced_hide_shorts_dislike_button_title">Sembunyikan tombol Tidak Suka</string>
     <string name="revanced_hide_shorts_green_screen_button_summary_off">Tombol layar hijau ditampilkan</string>
     <string name="revanced_hide_shorts_green_screen_button_summary_on">Tombol layar hijau disembunyikan</string>
-    <string name="revanced_hide_shorts_green_screen_button_title">Sembunyikan tombol Layar Hijau</string>
+    <string name="revanced_hide_shorts_green_screen_button_title">Sembunyikan tombol \'Layar hijau\'</string>
     <string name="revanced_hide_shorts_hashtag_button_summary_off">Tombol tagar ditampilkan</string>
     <string name="revanced_hide_shorts_hashtag_button_summary_on">Tombol tagar disembunyikan</string>
     <string name="revanced_hide_shorts_hashtag_button_title">Sembunyikan tombol tagar</string>
@@ -489,12 +506,15 @@ Jika tata letak layar pemutar berubah karena perubahan di sisi server, tata leta
     <string name="revanced_hide_shorts_like_button_summary_off">Tombol suka ditampilkan</string>
     <string name="revanced_hide_shorts_like_button_summary_on">Tombol suka disembunyikan</string>
     <string name="revanced_hide_shorts_like_button_title">Sembunyikan tombol Suka</string>
+    <string name="revanced_hide_shorts_live_preview_summary_off">Pratinjau langsung ditampilkan</string>
+    <string name="revanced_hide_shorts_live_preview_summary_on">Pratinjau langsung disembunyikan</string>
+    <string name="revanced_hide_shorts_live_preview_title">Sembunyikan pratinjau langsung</string>
     <string name="revanced_hide_shorts_navigation_bar_summary_off">Bilah navigasi ditampilkan</string>
     <string name="revanced_hide_shorts_navigation_bar_summary_on">Bilah navigasi disembunyikan</string>
     <string name="revanced_hide_shorts_navigation_bar_title">Sembunyikan bilah navigasi</string>
     <string name="revanced_hide_shorts_new_posts_button_summary_off">Tombol postingan baru ditampilkan</string>
     <string name="revanced_hide_shorts_new_posts_button_summary_on">Tombol postingan baru disembunyikan</string>
-    <string name="revanced_hide_shorts_new_posts_button_title">Sembunyikan tombol postingan Baru</string>
+    <string name="revanced_hide_shorts_new_posts_button_title">Sembunyikan tombol \'Postingan baru\'</string>
     <string name="revanced_hide_shorts_paused_overlay_buttons_summary_off">Tombol hamparan terjeda ditampilkan</string>
     <string name="revanced_hide_shorts_paused_overlay_buttons_summary_on">Tombol hamparan terjeda disembunyikan</string>
     <string name="revanced_hide_shorts_paused_overlay_buttons_title">Sembunyikan tombol hamparan terjeda</string>
@@ -534,6 +554,15 @@ Jika tata letak layar pemutar berubah karena perubahan di sisi server, tata leta
     <string name="revanced_hide_stop_ads_button_summary_off">Tombol hentikan iklan ditampilkan</string>
     <string name="revanced_hide_stop_ads_button_summary_on">Tombol hentikan iklan disembunyikan</string>
     <string name="revanced_hide_stop_ads_button_title">Sembunyikan Hentikan iklan</string>
+    <string name="revanced_hide_store_button_summary_off">Tombol Belanja ditampilkan</string>
+    <string name="revanced_hide_store_button_summary_on">Tombol Belanja disembunyikan</string>
+    <string name="revanced_hide_store_button_title">Sembunyikan tombol Belanja</string>
+    <string name="revanced_hide_subscribe_button_in_channel_page_summary_off">Tombol Langganan ditampilkan</string>
+    <string name="revanced_hide_subscribe_button_in_channel_page_summary_on">Tombol Langganan disembunyikan</string>
+    <string name="revanced_hide_subscribe_button_in_channel_page_title">Sembunyikan tombol Berlangganan</string>
+    <string name="revanced_hide_subscribe_button_summary_off">Tombol Langganan ditampilkan</string>
+    <string name="revanced_hide_subscribe_button_summary_on">Tombol Langganan disembunyikan</string>
+    <string name="revanced_hide_subscribe_button_title">Sembunyikan tombol Berlangganan</string>
     <string name="revanced_hide_subscribed_channels_bar_summary_off">Bilah saluran yang diikuti ditampilkan.</string>
     <string name="revanced_hide_subscribed_channels_bar_summary_on">Bilah saluran langganan disembunyikan.</string>
     <string name="revanced_hide_subscribed_channels_bar_title">Sembunyikan bilah saluran untuk mengikuti</string>
@@ -583,15 +612,9 @@ Keterbatasan:
     <string name="revanced_hide_view_products_summary_off">Tampilan spanduk produk ditunjukkan.</string>
     <string name="revanced_hide_view_products_summary_on">Tampilan spanduk produk disembunyikan.</string>
     <string name="revanced_hide_view_products_title">Sembunyikan tampilan spanduk produk</string>
-    <string name="revanced_hide_visit_community_button_summary_off">Tombol kunjungi komunitas ditampilkan.</string>
-    <string name="revanced_hide_visit_community_button_summary_on">Tombol kunjungi komunitas tersembunyi.</string>
-    <string name="revanced_hide_visit_community_button_title">Sembunyikan tombol kunjungi komunitas</string>
-    <string name="revanced_hide_visit_store_button_summary_off">Tombol kunjungi toko ditampilkan.</string>
-    <string name="revanced_hide_visit_store_button_summary_on">Tombol kunjungi toko tersembunyi.</string>
-    <string name="revanced_hide_visit_store_button_title">Sembunyikan tombol kunjungi toko</string>
-    <string name="revanced_hide_visual_spacers_summary_off">Pembatas visual ditampilkan.</string>
-    <string name="revanced_hide_visual_spacers_summary_on">Pembatas visual disembunyikan.</string>
-    <string name="revanced_hide_visual_spacers_title">Sembunyikan pembatas visual</string>
+    <string name="revanced_hide_visual_spacer_summary_off">Pemisah visual ditampilkan</string>
+    <string name="revanced_hide_visual_spacer_summary_on">Pemisah visual disembunyikan</string>
+    <string name="revanced_hide_visual_spacer_title">Sembunyikan pemisah visual</string>
     <string name="revanced_hide_web_search_results_summary_off">Hasil pencarian web ditunjukkan.</string>
     <string name="revanced_hide_web_search_results_summary_on">Hasil pencarian web ditunjukkan.</string>
     <string name="revanced_hide_web_search_results_title">Sembunyikan hasil pencarian web</string>
@@ -607,6 +630,7 @@ Keterbatasan:
 <small>Български</small>"</string>
     <string name="revanced_language_BN">"Bengali
 <small>বাংলা</small>"</string>
+    <string name="revanced_language_CA">"Catalan"</string>
     <string name="revanced_language_DEFAULT">Bahasa Aplikasi</string>
     <string name="revanced_language_title">Bahasa RVX</string>
     <string name="revanced_miniplayer_double_tap_action_summary_off">Tindakan ketuk dua kali dan cubit untuk mengubah ukuran dinonaktifkan</string>
@@ -988,7 +1012,7 @@ Sudah ada"</string>
     <string name="revanced_settings_import">Impor</string>
     <string name="revanced_settings_import_copy">Salin</string>
     <string name="revanced_settings_import_reset">Pengaturan ReVanced diatur ke bawaan</string>
-    <string name="revanced_settings_import_success">Mengimpor setelan %d</string>
+    <string name="revanced_settings_import_success">%d Setelan terimpor</string>
     <string name="revanced_settings_reset">Atur ulang</string>
     <string name="revanced_settings_reset_color">Atur ulang warna</string>
     <string name="revanced_settings_search_clear_history">Hapus riwayat pencarian</string>
@@ -1084,9 +1108,9 @@ Sesuaikan kecerahan dengan mengusap secara vertikal pada sisi kiri layar"</strin
 Menyesuaikan volume dengan mengusap secara vertikal di sisi kanan layar"</string>
     <string name="revanced_swipe_volume_title">Aktifkan gerakan volume</string>
     <string name="revanced_switch_create_with_notifications_button_summary_off">Tombol Buat tidak bertukar posisi dengan tombol Pemberitahuan.</string>
-    <string name="revanced_switch_create_with_notifications_button_summary_on">"Tombol Buat ditukar dengan tombol Notifikasi.
+    <string name="revanced_switch_create_with_notifications_button_summary_on">"Tombol buat diganti dengan tombol Notifikasi
 
-Catatan: Mengaktifkan ini juga secara paksa menyembunyikan iklan video."</string>
+Catatan: Mengaktifkan ini juga akan memaksa menyembunyikan iklan video"</string>
     <string name="revanced_switch_create_with_notifications_button_title">Tukar tombol buat dan pemberitahuan</string>
     <string name="revanced_switch_create_with_notifications_button_user_dialog_message">"Menonaktifkan setelan ini juga akan menonaktifkan pemblokiran iklan di Shorts.
 
